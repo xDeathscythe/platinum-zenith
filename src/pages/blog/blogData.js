@@ -1,5 +1,115 @@
 const rawBlogPosts = [
   {
+    slug: 'kraj-akcije-cyber-monday-cene-telegram-woocommerce-niwa-ai-manychat-2026',
+    title: 'Kraj akcije posle Cyber Monday-a: cene iz Telegrama, Niwa AI vs ManyChat',
+    excerpt: 'Akcija traje do ponedeljka, a u utorak DM i dalje nudi stari popust. Kako Niwa AI i ManyChat prate cene u WooCommerce-u i kako ih vratiti sa telefona.',
+    date: '2026-11-28',
+    readTime: '8 min read',
+    category: 'E-Commerce',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Niwa AI', 'ManyChat', 'WooCommerce', 'Cyber Monday', 'Akcijske cene', 'Telegram'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Subota je, 28. novembar. Black Friday je prošao, a vlasnica WooCommerce prodavnice opreme za kafu drži akciju do Cyber Monday-a, 30. novembra. Na akciji je 60 proizvoda: 46 običnih i 14 ručnih mlinova koji dolaze u dve boje. Mlin koji regularno košta 42.000 dinara sada je 31.500.
+
+Primer je izmišljen, a brojevi služe samo da račun bude konkretan. Teži deo akcije počinje u utorak ujutru. Cene treba vratiti, i to tačno na one koje su važile pre akcije. A pitanje "koliko je mlin?" stiže i u utorak, u Instagram DM, na WhatsApp i u chat na sajtu. Ako odgovor i dalje kaže 31.500, a sajt pokazuje 42.000, kupac ili pita zašto ste ga namamili, ili zatvori karticu.
+
+Ovaj tekst je o tom prelazu. Gde sve živi cena tokom akcije, šta ManyChat zna o vašoj ceni, kako Niwa AI menja i vraća cene iz Telegrama ili WhatsApp-a i šta da proverite pre ponedeljka u ponoć.
+
+## Cena tokom akcije živi na tri mesta
+
+Prvo mesto je WooCommerce: regularna cena, akcijska cena i datumi akcije, ako ste ih upisali. Po toj ceni kupac zaista plaća.
+
+Drugo mesto su odgovori u porukama. Cena upisana u tok razgovora, u bazu znanja ili u sačuvan odgovor je kopija. Kopija ne zna da je akcija gotova.
+
+Treće mesto je sve ostalo: baner na početnoj, objava sa kodom, priča na Instagramu. Na to se vraćamo pri kraju.
+
+Dok se ta tri broja slažu, akcija radi. Kad se razidu, prodavnica u utorak odgovara cenom koja više ne važi, i to baš ljudima koji su spremni da plate.
+
+## Šta ManyChat zna o vašoj ceni
+
+ManyChat AI može da odgovori o ceni iz dva izvora. Prvi je tekst koji upišete u tok ili u AI Step. Drugi je baza znanja, [Manychat AI Knowledge](https://help.manychat.com/en/articles/17742127-manychat-ai-knowledge). Po zvaničnoj dokumentaciji, baza znanja trenutno radi samo za Instagram, u beta je fazi i prima tekst ili javne linkove. Linkovi se skeniraju stranicu po stranicu. Početna strana ne povlači podstranice, pa svaki proizvod koji AI treba da zna dodajete posebno, a AI koristi tekst izvučen sa te stranice.
+
+U februaru 2026. stigao je [Knowledge v2](https://community.manychat.com/product-updates/knowledge-v2-import-website-content-and-review-what-your-ai-knows-9132): uvoz sa sajta, pregled izvučenog teksta i osvežavanje linka da se stranica ponovo skenira. Korisno je. Ali cena u odgovoru je onda sveža onoliko koliko i poslednje skeniranje te stranice. Za 60 proizvoda na akciji to je 60 linkova koje treba osvežiti u utorak, i još jednom kad sledeća akcija krene. ManyChat uz to navodi da izmena znanja važi od sledećeg novog razgovora, ne usred onog koji je već u toku.
+
+WooCommerce nije na [stranici ManyChat integracija](https://manychat.com/integrations). Vezu možete da napravite preko Zapier-a, Make-a ili API-ja, ali je gradite i održavate vi. O ceni otkucanoj u toku za komentare pisali smo u tekstu [Black Friday komentari na Instagramu](/blog/black-friday-instagram-komentari-woocommerce-niwa-ai-manychat-2026). Ovde nas zanima drugi deo posla: kako da promenite i vratite cenu, a da je odgovori prate.
+
+ManyChat ne menja cene u vašoj prodavnici i to od njega niko ni ne očekuje. Zato posle akcije imate dva odvojena posla: cene u WooCommerce-u i sve što ManyChat zna o tim cenama.
+
+## Niwa čita cenu iz WooCommerce-a pre svakog odgovora
+
+Niwa AI je WordPress plugin, pa joj WooCommerce nije spoljna integracija. Kada kupac pita za proizvod u Instagram DM-u, Messenger-u, na WhatsApp-u ili u chatu na sajtu, Niwa pre odgovora proveri u živom WooCommerce-u da li je proizvod objavljen i vidljiv, da li je na stanju i kolike su mu regularna i akcijska cena. Model dobija tu proverenu cenu, ne kopiju od prošle nedelje.
+
+Zato u utorak u odgovorima nema šta da se osvežava. Kad se akcijska cena u WooCommerce-u završi, sledeći odgovor kaže 42.000. Svejedno je da li ste cenu promenili ručno u wp-admin-u ili preko Niwe.
+
+Kada cenu menja sama Niwa, posle upisa obriše keš tog proizvoda i osveži svoj indeks za njega, pa pretraga proizvoda u chatu odmah vidi novo stanje.
+
+Kupac onda dobije link ka proizvodu i na sajtu vidi istu cenu koju mu je rekla poruka. Razgovor i kasa čitaju isti broj, i to je cela poenta.
+
+## Promena cena iz Telegrama ili WhatsApp-a
+
+Druga polovina posla je na vašoj strani. Niwa ima ličnog asistenta za vlasnika koji radi iz Telegrama, WhatsApp-a i chata u WordPress adminu. Za cene ima nekoliko alata i vredi znati koji šta radi.
+
+### Jedan proizvod, sa datumom kraja
+
+Za običan proizvod napišete, recimo: "Ručni mlin crni, akcijska cena 31.500 do 30. novembra." Niwa upiše akcijsku cenu i datume akcije u sam proizvod. Po [dokumentaciji WooCommerce-a](https://woocommerce.com/document/managing-products/product-editor-settings/), akcijska cena prestaje da se prikazuje na kraju dana upisanog kao datum kraja, u 23:59. Akcija se tako završi sama, i u prodavnici i u svakom sledećem odgovoru Niwe.
+
+Za varijacije postoji poseban alat koji upisuje akcijsku cenu i datume po tačnoj varijaciji. Ako varijacije imaju različite cene, a vi ste dali jednu, Niwa pita koja cena ide uz koju varijaciju. Ne pogađa.
+
+Podrazumevano menja samo akcijsku cenu, a regularnu ne dira dok to izričito ne tražite. Kod akcije je to presudno, jer posle nje baš regularna cena mora da ostane kakva je bila.
+
+### Spisak proizvoda iz tabele
+
+Za 60 proizvoda niko ne kuca 60 poruka. Pošaljete Niwi u Telegram CSV ili XLSX tabelu sa SKU šifrom ili ID-jem proizvoda i novom cenom. Niwa pročita tabelu i postavi svakoj stavci njenu cenu. U našem primeru 46 običnih proizvoda i 14 mlinova u po dve boje daju 74 reda. Jedan prolaz prima do 1.000 stavki, a pregled izmene prikazuje prvih 25.
+
+### Ceo katalog za isti procenat
+
+Za isti popust na celu prodavnicu Niwa ima alat za ceo katalog: procenat ili fiksan iznos, na sve objavljene obične proizvode, po želji i na varijacije. Granica je jasna. Alat radi nad celim katalogom, ne nad jednom kategorijom. Ako je na akciji samo kategorija mlinova, koristite tabelu.
+
+## Vraćanje cena bez prepisivanja
+
+Svaku izmenu Niwa pamti kao jedan zadatak, sa kopijom regularne i akcijske cene svake stavke pre izmene. Iz toga slede dve stvari.
+
+Prva je poništavanje. U chatu napišete "vrati poslednju izmenu" i Niwa vrati cene iz poslednjeg završenog zadatka. U Niwa aplikaciji, na stranici Personal Assistant, kartica Activity prikazuje svaki zadatak i kanal sa kog je stigao (Telegram, WhatsApp ili WordPress), uz dugme Undo this change dok je poništavanje moguće. Ako poništavanje ne uspe, ništa drugo se ne menja.
+
+Druga je da ne ostane pola kataloga na akciji. Ako jedna stavka u masovnoj izmeni ne može da se sačuva, Niwa vrati i one koje je u tom prolazu već promenila i javi grešku.
+
+Postoji i granica u drugom smeru. Iz sopstvenih zakazanih i proaktivnih zadataka Niwa ne može da promeni cenu, zalihe ili status proizvoda bez vaše potvrde. Cenu menja vaša poruka, ne njena procena.
+
+Kod poništavanja pazite na jedno. Komanda u chatu vraća samo poslednji završen zadatak. Ako ste posle akcije tražili još nešto, akciju vraćate iz kartice Activity, ne iz chata. Zato je za Cyber Monday najčistije da akcijske cene imaju datum kraja, a da Undo ostane rezerva.
+
+## Postupak od subote do utorka
+
+Ovo je naš predlog rasporeda, ne podešavanje plugina.
+
+- U subotu pošaljite tabelu akcijskih cena i tražite da Niwa pre upisa pokaže šta menja. Proverite da li svaka varijacija ima svoju cenu.
+- Uz svaku akcijsku cenu upišite datum kraja 30. novembar. Tako kraj akcije ne zavisi od toga da li ste u ponoć budni.
+- U nedelju sa drugog naloga pošaljite DM "koliko je mlin?" i uporedite odgovor sa cenom na sajtu.
+- U utorak u 9 pitajte Niwu "koji proizvodi su još na akciji?". Pretraga proizvoda ume da izdvoji samo one na akciji, pa odmah vidite šta je ostalo.
+- Odmah posle toga pošaljite isti test DM. Sada odgovor treba da kaže regularnu cenu.
+- Baner i objavu sa kodom skinite sami. To Niwa u ovom postupku ne radi umesto vas.
+
+## Koliko košta jedna zastarela cena
+
+Primer je ilustrativan, brojevi nisu mereni. Mlin regularno košta 42.000 dinara, na akciji 31.500, razlika je 10.500. Recimo da u utorak 12 ljudi u porukama dobije staru cenu. Ako svima ispoštujete tu cenu, dali ste 126.000 dinara popusta koji niste planirali. Ako ne ispoštujete, imate 12 razgovora u kojima kupac misli da ste ga prevarili, i to u nedelji kad ljudi najviše porede cene.
+
+Vaš broj će biti drugačiji. Ali zastarela cena u odgovoru je besplatna samo dok je niko ne pita.
+
+## Kada je ManyChat bolji izbor
+
+Ako prodajete uglavnom kroz Instagram, imate nekoliko glavnih proizvoda i radite Live prodaju, ManyChat je zreliji. Za pet proizvoda ručno osvežavanje znanja je posao od deset minuta, a tim radi iz jedne aplikacije.
+
+Ako imate WooCommerce katalog sa desetinama proizvoda i varijacija, a cene se menjaju sa svakom akcijom, Niwa je bolji izbor. Odgovor u DM-u čita cenu iz WooCommerce-a. Cene menjate iz Telegrama ili tabelom, akcija se gasi po datumu, a pogrešna izmena se poništava jednim dugmetom.
+
+Kako izgleda upravljanje prodavnicom sa telefona pogledajte na stranici [Niwa za WordPress i WooCommerce iz Telegrama i WhatsApp-a](https://niwachat.com/woocommerce-automation-telegram-whatsapp/). Ako akcija dovodi posete, a prodaje nema, krenite od teksta [zašto web shop nema prodaju](/web-shop-nema-prodaju) i od [optimizacije konverzije](/cro). Za proizvode koji su se rasprodali preko vikenda pogledajte [listu čekanja za rasprodat proizvod](/blog/lista-cekanja-rasprodat-proizvod-woocommerce-niwa-ai-manychat-2026), a za stanje zaliha u porukama tekst [zalihe u Instagram DM-u](/blog/instagram-dm-woocommerce-zalihe-niwa-ai-manychat-2026). Šta radimo za online prodavnice imate na stranici [marketing za e-commerce](/industrije/e-commerce).
+
+Ako hoćete da pre sledeće akcije prođemo gde sve kod vas živi cena, pošaljite nam kroz [kontakt formu](/kontakt) adresu prodavnice i koliko proizvoda stavljate na akciju. Proći ćemo proizvode, odgovore u porukama i plan za dan posle akcije.
+`,
+  },
+  {
     slug: 'prihvatanje-ponude-mejlom-e-potpis-ugovor-avans-prodajni-proces-srbija-2026',
     title: 'Prihvatanje ponude mejlom i e-potpis: od usmenog da do ugovora i avansa',
     excerpt: 'Kupac kaže da na telefonu, a ugovor i avans kasne ili ne stignu. Kada je mejl dovoljan kao prihvatanje ponude, šta važi za e-potpis i šta traži novi Zakon o zaštiti potrošača.',

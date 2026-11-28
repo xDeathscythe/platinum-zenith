@@ -3,6 +3,15 @@
 
 export const blogIndexPosts = [
   {
+    "slug": "kraj-akcije-cyber-monday-cene-telegram-woocommerce-niwa-ai-manychat-2026",
+    "title": "Kraj akcije posle Cyber Monday-a: cene iz Telegrama, Niwa AI vs ManyChat",
+    "excerpt": "Akcija traje do ponedeljka, a u utorak DM i dalje nudi stari popust. Kako Niwa AI i ManyChat prate cene u WooCommerce-u i kako ih vratiti sa telefona.",
+    "date": "2026-11-28",
+    "category": "E-Commerce",
+    "readTime": "8 min read",
+    "isDraft": false
+  },
+  {
     "slug": "prihvatanje-ponude-mejlom-e-potpis-ugovor-avans-prodajni-proces-srbija-2026",
     "title": "Prihvatanje ponude mejlom i e-potpis: od usmenog da do ugovora i avansa",
     "excerpt": "Kupac kaže da na telefonu, a ugovor i avans kasne ili ne stignu. Kada je mejl dovoljan kao prihvatanje ponude, šta važi za e-potpis i šta traži novi Zakon o zaštiti potrošača.",
