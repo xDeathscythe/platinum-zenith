@@ -1,5 +1,109 @@
 const rawBlogPosts = [
   {
+    slug: 'kontakti-iz-dm-saglasnost-email-lista-woocommerce-niwa-ai-manychat-2026',
+    title: 'Kontakti iz DM-a posle Black Friday-a: ko sme na listu, Niwa AI vs ManyChat',
+    excerpt: 'Posle Black Friday-a imate stotine ljudi iz DM-a i nove kupce. Ko sme da dobije Cyber Monday ponudu i kako Niwa AI i ManyChat beleže saglasnost.',
+    date: '2026-11-29',
+    readTime: '8 min read',
+    category: 'E-Commerce',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Niwa AI', 'ManyChat', 'WooCommerce', 'Email marketing', 'Saglasnost', 'Instagram DM'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Nedelja je, 29. novembar, uveče. Sutra je Cyber Monday. Vlasnica WooCommerce prodavnice kozmetike gleda šta je ostalo posle vikenda: 340 ljudi joj je pisalo u Instagram DM i na Messenger, 120 je naručilo na sajtu, a 46 je ostavilo email na sajtu da dobije kod za popust ili da im se javi kad stigne rasprodat serum. Plan za ponedeljak je kratak: svima poslati "poslednji dan akcije".
+
+Primer je izmišljen, brojevi služe da račun bude konkretan. Problem je stvaran. Tih 506 ljudi nije dalo istu dozvolu. Jedni su postavili pitanje, drugi su kupili, a samo 46 je tražilo da im se javite. Ovaj tekst objašnjava kako da ih razdvojite pre slanja i koji alat to radi umesto vas.
+
+## Tri grupe koje se posle akcije pomešaju
+
+- **Ljudi koji su pisali u DM.** Pitali su za cenu, nijansu, dostavu. Pristali su na razgovor, ne na promocije. Uz to imate njihov Instagram ili Messenger nalog, a email najčešće nemate.
+- **Kupci.** Email i telefon su upisali na checkout-u jer bez toga nema dostave. To je podatak za porudžbinu.
+- **Ljudi koji su sami ostavili kontakt.** Upisali su email za kod za popust, za listu čekanja ili su poslali formu. Samo ova grupa je svesno tražila vašu poruku.
+
+Zakon je ovde kratak. [Zakon o elektronskoj trgovini](https://www.paragraf.rs/propisi/zakon_o_elektronskoj_trgovini.html), član 8: komercijalna poruka elektronskim putem šalje se samo uz prethodni pristanak, a opoziv pristanka morate prihvatiti. U tekstu člana nema izuzetka za postojeće kupce. [Zakon o zaštiti podataka o ličnosti](https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html), član 15: kad se obrada zasniva na pristanku, morate moći da pokažete da je osoba pristala. Osećaj da bi "sigurno htela da čuje za akciju" nije dokaz. Dokaz je zapis: ko je ostavio adresu, kada i gde.
+
+## Šta Meta dozvoljava u porukama
+
+Mnogi prvo pokušaju preko DM-a, jer su ljudi tamo već pisali. Meta ne dozvoljava automatske poruke kada prođe 24 sata od poslednje poruke kupca, na Messenger-u, Instagramu i WhatsApp-u. [ManyChat to piše otvoreno](https://help.manychat.com/en/articles/17742014-understanding-messaging-windows) i sam zaustavlja zakazane poruke kontaktima van tog prozora. Na Instagramu i Messenger-u ostaje još 7 dana za ručne poruke iz Inbox-a.
+
+Ko vam je pisao u petak, u nedelju uveče ne može da dobije automatski podsetnik u DM. To važi za svaki alat, pa i za Niwu.
+
+ManyChat ovde ima nešto što Niwa nema: [Messenger Lists](https://help.manychat.com/en/articles/17742222-messenger-lists-in-manychat). Kupac se na Messenger-u prijavi na listu i posle prima poruke i van 24 sata, dok se ne odjavi. Ako vam je Messenger glavni prodajni kanal, to je prava prednost.
+
+## Kako ManyChat beleži saglasnost za email
+
+Email kanal u ManyChat-u postoji na plaćenim planovima. Adresa se skuplja u razgovoru preko Data Collection bloka. [Odgovor tipa Email](https://help.manychat.com/en/articles/17741967-data-collection-block) ima dve opcije: da se adresa sačuva u sistemsko polje i Email opt-in, koji beleži da osoba pristaje na marketinške emailove. U profilu kontakta vidi se da li je opt-in uključen.
+
+Kod uvoza liste ManyChat traži da potvrdite da imate saglasnost, a [svi uvezeni kontakti se tretiraju kao prijavljeni](https://help.manychat.com/en/articles/17742252-how-to-import-contacts-for-email-and-sms-campaigns). Saglasnost prikupljate van ManyChat-a i za nju odgovarate vi. Uvoz je na novim nalozima isključen dok ga podrška ne odobri.
+
+Prednost je jasna: email tražite u istom DM razgovoru. Niwa u Instagram DM-u ne pita za email za listu.
+
+Za WooCommerce prodavnicu problem je na drugom mestu. WooCommerce nije na listi ManyChat integracija, pa ManyChat ne vidi porudžbine iz vaše prodavnice bez dodatnog povezivanja. Ne zna ko je od 340 ljudi iz DM-a kupio, a ko je samo pitao za cenu. Razdvajanje ostaje vama, preko tagova i ručnog rada.
+
+## Kako Niwa razdvaja kontakte sama
+
+Niwa radi u WordPress-u, pored WooCommerce-a, i uz svaki kontakt čuva odakle je došao i da li postoji saglasnost:
+
+- Ko piše u Instagram DM, Messenger ili WhatsApp postaje kontakt već pri prvoj poruci, ali bez saglasnosti. U kodu plugina razlog je napisan doslovno: pisanjem nisu pristali ni na šta.
+- Ko kupi ili upiše email na checkout-u takođe se čuva bez saglasnosti. Porudžbina i podsetnik za napuštenu korpu se ne računaju kao pristanak na promocije.
+- Ko u chatu na sajtu traži čoveka i ostavi email za odgovor čuva se bez saglasnosti, jer je adresu dao za taj zahtev.
+- Saglasnost se upisuje kad osoba sama ostavi podatke: forma za leadove, zakazivanje termina, email za kod za popust, lista čekanja. Ako je neko ranije pisao u DM, a sada popuni formu, saglasnost se dopisuje sa novim vremenom, a prvobitni izvor ostaje zapisan.
+
+U Niwa aplikaciji, na stranici Contacts, svaki kontakt ima rečenicu o poreklu, na primer "Wrote to you on Instagram", "Placed an order in your shop", "Left an email to get a discount code" ili "Asked to hear when a product arrives". Lista se deli na grupe Customers, Leads i Waiting for you. Kupac je kontakt sa plaćenom WooCommerce porudžbinom ili završenim terminom.
+
+Iz toga sledi nekoliko stvari koje vlasnik ne mora da podešava:
+
+- Automatske poruke klijentima (javljanje posle termina, rođendanska poruka, ponuda za oslobođen termin) preskaču kontakte bez saglasnosti. U kartici takvog kontakta piše da mu Niwa ne šalje ništa, jer vam je pisao ili kupio, a podatke nije ostavio u formi ili pri zakazivanju.
+- Za ljude koji su samo pisali ili kupili ne stiže vam obaveštenje "novi kontakt".
+- U Niwa analitici saobraćaja lead se beleži tek kad je kontakt sačuvan sa saglasnošću, i to uz izvor posete. Isto važi za A/B test stranice sa ciljem lead. Tih 340 DM poruka ne naduvava broj leadova.
+
+## Tok koji se meri: od komentara do adrese koju smete da koristite
+
+Konkretan tok izgleda ovako:
+
+- Neko u DM-u pita da li serum postoji u većem pakovanju. Niwa odgovara na osnovu WooCommerce-a: cena, stanje i link na proizvod.
+- Kupac otvara link na sajtu. Ako je proizvod rasprodat, chat na sajtu nudi listu čekanja. Ako se koleba, prozor za popust traži email pre nego što pošalje kod. Obe funkcije su podrazumevano isključene, uključujete ih vi.
+- Taj email ulazi u kontakte sa saglasnošću i izvorom. Lead se upisuje u analitiku uz izvor posete, a ako je link iz DM-a imao UTM parametre, vidi se i odakle je došao. Porudžbina koja posle stigne dobija svoju atribuciju u istoj prodavnici.
+
+ManyChat ima kraći put do emaila, jer ga traži u DM-u. Niwa adresu dobija tamo gde kupac vidi proizvod, cenu i uslove, i meri šta se posle desilo. Za prodavnicu koja živi od sajta, ovaj drugi put vredi više.
+
+Važna granica: Niwa ne spaja automatski Instagram profil i email sa sajta u jedan profil. Kontakt iz DM-a i kontakt sa forme su dva zapisa. Izuzetak je WhatsApp, gde se broj povezuje kada se tačno poklapa sa brojem iz zakazanog termina. Plugin namerno ne pogađa identitet po imenu ili emailu. Ako vam neko obeća jedan profil kupca kroz sve kanale bez ikakve prijave, pitajte kako to dokazuje.
+
+## Pre slanja Cyber Monday emaila
+
+Postupak traje oko 15 minuta:
+
+- U Niwa aplikaciji otvorite Contacts i kliknite Export CSV. Fajl ima kolone Source i Consent.
+- Za promotivnu poruku zadržite samo redove gde je Consent = Yes. Ostali su ljudi koji su pisali, kupili ili tražili odgovor na jedno pitanje.
+- Pročitajte tekst koji ljudi vide kada ostavljaju email. Pitanje u prozoru za kod za popust pišete sami u podešavanjima. Ako piše samo "šaljemo vam kod", osoba je pristala na kod. Dopišite da će stizati i ponude, i dodajte kako se odjavljuje. Niwa beleži da je osoba sama ostavila adresu, a vi odgovarate za to na šta je pristala.
+- Kupcima bez saglasnosti ponudite prijavu kao poseban izbor, odvojen od same porudžbine, na primer na stranici zahvalnice. Ovo je naš praktični predlog, ne podešavanje plugina.
+- U svaki promotivni email stavite vidljiv link za odjavu. [Google](https://support.google.com/a/answer/81126) za pošiljaoce sa više od 5.000 poruka dnevno ka Gmail-u traži i odjavu jednim klikom.
+
+## Računica: zašto je manja lista jača
+
+Google traži da stopa prijava za spam u Postmaster Tools ostane ispod 0,3%. Na 1.000 poslatih poruka to su 3 prijave.
+
+U našem primeru, izvoz "svi koji imaju email" daje 166 adresa: 120 kupaca i 46 ljudi sa sajta, ako se ne preklapaju. Na 166 poruka jedna jedina prijava je 0,6%, duplo više od granice. Kupac koji je od vas očekivao samo potvrdu porudžbine je upravo onaj koji pritisne "spam". Lista od 46 ljudi koji su tražili kod ili obaveštenje je manja, ali oni vašu poruku čekaju.
+
+Brojevi su izračunati za izmišljeni primer, nisu izmereni.
+
+## Kada je ManyChat bolji izbor
+
+ManyChat ima smisla ako prodajete pretežno kroz Messenger i želite Messenger Lists, ako hoćete email u istom DM razgovoru bez odlaska na sajt, ili ako prodaja ne ide kroz WooCommerce.
+
+Za WordPress i WooCommerce vlasnika kome sajt nosi prodaju, Niwa je jači izbor. Kontakti stižu već razvrstani po poreklu i saglasnosti, kupci iz prodavnice su odvojeni od ljudi koji su samo pitali, a lead se broji tek kad ga osoba sama ostavi. Kako izgleda taj korak u chatu na sajtu, pogledajte na stranici [Niwa za pretvaranje posetilaca u leadove](https://niwachat.com/turn-website-visitors-into-leads/).
+
+## Šta da pročitate dalje
+
+Ako prodavnica ima posete, a malo porudžbina, počnite od [zašto web shop nema prodaju](/web-shop-nema-prodaju) i [optimizacije konverzije](/cro). Za listu čekanja pogledajte [kako se rasprodat proizvod pretvara u email](/blog/lista-cekanja-rasprodat-proizvod-woocommerce-niwa-ai-manychat-2026), za merenje [atribuciju porudžbina iz Instagram DM-a](/blog/instagram-dm-woocommerce-atribucija-porudzbina-niwa-ai-manychat-2026), a za osnove [email listu za male firme](/blog/email-lista-za-male-firme-srbija-2026). Šta radimo za online prodavnice piše na stranici [za e-commerce](/industrije/e-commerce).
+
+Ako vam posle vikenda akcije kontakti izgledaju kao jedna gomila, [pišite nam](/kontakt). Prvo razdvojimo ko sme da dobije ponudu, pa tek onda pišemo poruku.
+`,
+  },
+  {
     slug: 'google-ads-za-odvoz-suta-kontejnere-gradjevinski-otpad-cena-upita-srbija-2026',
     title: 'Google Ads za odvoz šuta i kontejnere 2026: cena upita i zakon o otpadu',
     excerpt: 'Vlasnik koji renovira i izvođač sa pet gradilišta ne vrede isto. Koliko sme da košta upit za kontejner, šta isključiti i šta novi zakon o otpadu menja od 2027.',
