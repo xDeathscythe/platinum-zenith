@@ -1,5 +1,135 @@
 const rawBlogPosts = [
   {
+    slug: 'google-ads-za-odvoz-suta-kontejnere-gradjevinski-otpad-cena-upita-srbija-2026',
+    title: 'Google Ads za odvoz šuta i kontejnere 2026: cena upita i zakon o otpadu',
+    excerpt: 'Vlasnik koji renovira i izvođač sa pet gradilišta ne vrede isto. Koliko sme da košta upit za kontejner, šta isključiti i šta novi zakon o otpadu menja od 2027.',
+    date: '2026-11-29',
+    readTime: '9 min read',
+    category: 'Google Ads',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Google Ads', 'Odvoz šuta', 'Kontejneri', 'Građevinski otpad', 'Lokalni biznis', 'CPL'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Novi Zakon o upravljanju otpadom dao je firmama godinu dana da usklade poslovanje. Taj rok ističe 12. decembra 2026. Od 1. januara 2027. Dokument o kretanju otpada predaje se Agenciji za zaštitu životne sredine samo elektronski, i to najkasnije na dan kad otpad krene sa lokacije.
+
+Za firmu koja iznajmljuje kontejnere i odvozi šut, to nije samo papirologija. Izvođač sa pet gradilišta od januara traži prevoznika koji ima dozvolu i koji mu ne pravi problem sa dokumentima. Vlasnik stana koji renovira kupatilo i dalje kuca "kontejner za šut cena" i zove prvi broj koji vidi. To su dva različita kupca, a u većini naloga plaća ih ista kampanja.
+
+Ovaj tekst je za vlasnike firmi za odvoz građevinskog otpada i iznajmljivanje kontejnera. Pokazaćemo koliko sme da košta upit za svakog od njih, kako udaljenost jede zaradu i šta isključiti da budžet ne ode na ljude koji traže kontejner za stanovanje.
+
+## Dva kupca koji kucaju skoro iste reči
+
+**Vlasnik koji renovira.** "Kontejner za šut", "odvoz šuta cena", "kontejner za građevinski otpad Novi Sad". Jedna tura, retko dve. Hoće cenu odmah i kontejner sutra, a bira između dve firme koje se prve jave. Posao je mali, ali se brzo zatvara.
+
+**Izvođač ili firma.** Moleri, keramičari, firme za adaptacije, manji građevinci, upravnici zgrada. Kucaju slične reči, uz "za firme", "redovno" ili "više tura". Neki ne kucaju ništa, nego pozovu jer su vaš oglas videli tri puta. Takav kupac vozi sa vama mesecima.
+
+Kad obe grupe idu u istu kampanju sa istim oglasom, algoritam puni budžet vlasnicima stanova, jer ih ima više i jeftinije konvertuju. Izvođač vidi "kontejner već od..." i zaključi da radite samo jednokratne ture.
+
+## Šta novi zakon menja za vašu kampanju
+
+[Zakon o upravljanju otpadom](https://www.paragraf.rs/propisi/zakon_o_upravljanju_otpadom.html) ("Sl. glasnik RS", br. 109/2025) stupio je na snagu 12. decembra 2025. Nekoliko odredbi direktno utiče na to šta smete da obećate u oglasu i šta pitate u formi.
+
+- **Dozvole.** Zakon traži posebnu dozvolu za sakupljanje i posebnu za transport otpada (čl. 77). Za neopasan i inertni otpad izdaje ih Ministarstvo, pokrajina ili lokalna samouprava, zavisno od teritorije na kojoj radite (čl. 79). Pravnom licu koje upravlja otpadom bez dozvole preti privredni prestup sa kaznom od 1.500.000 do 3.000.000 dinara (čl. 106).
+- **Šut nije komunalni otpad.** Definicija komunalnog otpada izričito ne obuhvata otpad od građenja i rušenja (čl. 5). Redovan odvoz smeća nije za njega, i zato vaše tržište postoji.
+- **Dokument o kretanju otpada.** Kretanje otpada prati poseban dokument, osim za otpad iz domaćinstva (čl. 58). Od 1. januara 2027. držalac ga unosi u informacioni sistem Agencije najkasnije na dan kad otpad krene.
+- **Fizička lica.** Kad firma preuzima otpad od fizičkog lica, dužna je da uzme podatke iz lične karte i dokaz o poreklu otpada ili izjavu o državini (čl. 36).
+- **Divlje odlaganje.** Nekontrolisano odlaganje otpada od građenja i rušenja je zabranjeno (čl. 75).
+
+Rok za usklađivanje je godinu dana od stupanja na snagu (čl. 111), što [pregled advokatske kancelarije PR Legal](https://prlegal.rs/sr/novi-zakon-o-upravljanju-otpadom-pregled-kljucnih-novina-za-privredne-subjekte) navodi kao 12. decembar 2026. Šta tačno važi za vaš tok otpada proverite sa organom koji vam je izdao dozvolu. Ovo nije pravni savet, nego spisak stvari koje menjaju oglas.
+
+Za marketing iz toga sledi nešto vrlo konkretno. Broj dozvole stavite na odredišnu stranicu, odmah pored dugmeta za poziv. Firma bez dozvole to ne može da kopira. Izvođačima pišite o dokumentima i potvrdi o predaji, a ne o najnižoj ceni.
+
+U formi za fizička lica unapred napišite da će vam trebati podaci iz lične karte. Bolje da kupac to pročita na sajtu nego da se naljuti kad vozač izvadi papir.
+
+## Koliko sme da košta upit
+
+Primer ispod je izmišljen. Zamenite brojeve svojima, logika ostaje ista.
+
+Firma ima 20 kontejnera od 5 m3. Kupac za turu plaća 16.000 dinara: dostava, do tri dana na lokaciji, odvoz i predaja operateru. Predaja otpada košta firmu 3.500 dinara po turi, a kilometar kamiona sa gorivom, vozačem i amortizacijom 120 dinara.
+
+**Vlasnik stana, 10 km od baze.** Kamion dva puta ide tamo i nazad, ukupno 40 km, što je 4.800 dinara. Bruto zarada po turi je 7.700 dinara. Ako za dobijanje kupca dajete najviše 40% te zarade, kupac sme da košta 3.080 dinara. Kad svaki drugi poziv postane tura, poziv sme da košta najviše 1.540 dinara.
+
+**Izvođač, isto rastojanje.** Pet tura mesečno kroz osam meseci sezone je 40 tura i 308.000 dinara bruto zarade. I kad za akviziciju date samo 25%, takav klijent sme da košta 77.000 dinara. Ako 15% upita izvođača postane stalni klijent, otprilike svaki sedmi, upit sme da košta do 11.550 dinara.
+
+Ista ključna reč, a limit po upitu je sedam i po puta veći. Zato izvođači idu u posebnu kampanju sa posebnim ciljem. U zajedničkoj kampanji nikad nećete platiti klik koji takav kupac zaslužuje.
+
+## Udaljenost jede zaradu brže nego cena klika
+
+U istom primeru tura na 5 km donosi 10.100 dinara bruto. Na 15 km ostaje 5.300, na 20 km 2.900, a na 25 km samo 500 dinara. Tura sa drugog kraja grada je skoro besplatna vožnja.
+
+Google Ads podrazumevano prikazuje oglase i ljudima koji su u ciljanoj zoni i onima koji su za nju samo pokazali interesovanje ([Google: ciljanje geografskih lokacija](https://support.google.com/google-ads/answer/2453995?hl=sr)). Za kontejnere to znači pozive iz mesta u kojima ne radite ili radite sa gubitkom.
+
+- Ciljajte ljude koji su u zoni, ne one koje zona samo zanima.
+- Podelite zonu na pojaseve i bliskom pojasu dajte veću ponudu.
+- Na stranici napišite cenu po zonama ili doplatu po kilometru. Kupac sa 25 km treba da vidi doplatu pre nego što pozove.
+
+Kako se to podešava, objasnili smo u tekstu o [ciljanju lokacije u Google Ads](/blog/google-ads-ciljanje-lokacije-prisustvo-interesovanje-srbija-2026).
+
+## Ključne reči i negativne reči
+
+Reči koje donose posao: odvoz šuta, kontejner za šut, iznajmljivanje kontejnera za građevinski otpad, odvoz građevinskog otpada, čišćenje posle renoviranja, rušenje i odvoz. Sa gradom ili opštinom rade još bolje. Dodajte padeže i ćirilicu (šuta, kontejnera, контејнер за шут). Mnogi pišu i bez kvačica: "sut", "odvoz suta".
+
+Negativne reči, po grupama:
+
+- **Drugi kontejneri:** kontejner kuća, stambeni kontejner, kontejner za stanovanje, brodski kontejner, 20 stopa, 40 stopa, kancelarijski kontejner, sanitarni kontejner.
+- **Kupovina umesto najma:** prodaja kontejnera, polovni kontejner, kontejner za smeće, kante.
+- **Posao:** posao vozač, vozač C kategorije, oglasi za posao.
+- **Gradske usluge:** kabasti otpad besplatno, reciklažno dvorište, gradska čistoća, raspored odnošenja. Zakon predviđa centre za sakupljanje u koje građani sami donose kabasti otpad, a određuje ih lokalna samouprava (čl. 5). Ko traži besplatno odnošenje starog nameštaja, ne traži vas.
+- **Obrnuta potražnja:** šut za nasipanje, prodaja šuta, potreban šut. Taj čovek traži šut, ne nudi ga. Ostavite ove reči samo ako prodajete reciklirani agregat.
+- **Opasan otpad bez dozvole:** azbest, salonit ploče. Otpad sa azbestom zakon svrstava u opasan otpad od građenja i rušenja (čl. 5), a za njega važe posebna pravila. Ne obećavajte u oglasu posao za koji nemate papire.
+
+Prvih mesec dana izveštaj o terminima pretrage gledajte jednom nedeljno. O padežima i tipovima podudaranja više piše u [vodiču za tipove podudaranja](/blog/tipovi-podudaranja-kljucnih-reci-google-ads-lead-generation-srbija-2026).
+
+## Šta forma i telefon moraju da pitaju
+
+Upit za kontejner bez adrese i vrste otpada malo vredi. Pitajte:
+
+- adresu ili opštinu;
+- vrstu otpada: čist šut, mešani otpad, zemlja iz iskopa, kabasti otpad;
+- približnu količinu ili broj tura;
+- gde staje kontejner, u dvorištu ili na ulici;
+- datum;
+- da li naručuje fizičko lice ili firma.
+
+Poslednje pitanje šalje upit u pravu kampanju u CRM-u. Prodaja odmah zna da li treba da traži podatke iz lične karte i izjavu o poreklu otpada. Ako kontejner staje na ulicu ili trotoar, proverite pravila svog grada za zauzeće javne površine pre nego što date termin.
+
+Kako se forma pravi da filtrira, a ne da plaši, piše u [tekstu o kvalifikaciji kroz kontakt formu](/blog/kontakt-forma-kvalifikacija-leadova-konverzija-srbija-2026).
+
+## Kapacitet: koliko tura možete da prodate
+
+Dvadeset kontejnera koji se okreću na svaka četiri dana daju najviše 150 tura mesečno. Ako stalni klijenti već uzimaju 90, oglasima ostaje 60.
+
+Ako poziv košta 1.300 dinara i svaki drugi postane tura, jedna dobijena tura košta 2.600 dinara. Za 60 slobodnih tura to je 156.000 dinara mesečno. Sve preko toga kupuje pozive koje ćete odbiti.
+
+Kad su svi kontejneri napolju, pauzirajte kampanju za vlasnike stanova, a izvođačku ostavite. Nemojte samo da smanjite dnevni budžet. Kampanja nekim danima može da potroši do dva puta više od prosečnog dnevnog budžeta ([Google Ads pomoć](https://support.google.com/google-ads/answer/1704443?hl=sr)), pa i mali budžet pravi pozive koje ne možete da uslužite. Ista logika važi za [kapacitet prodaje i marketing budžet](/blog/kapacitet-prodaje-marketing-budzet-leadovi-srbija-2026).
+
+## Zima je vreme za izvođačku kampanju
+
+Od decembra do februara napolju se manje gradi, ali adaptacije stanova i lokala idu i zimi. Tada pripremite stranicu za firme, ponudu za redovne ture i primer potvrde o predaji. Kad u martu krenu gradilišta, izvođač već zna vaše ime. Od januara će tražiti i nekoga ko sa njim rešava Dokument o kretanju otpada.
+
+## Merenje: poseban broj i beleška posle poziva
+
+U Srbiji Google Ads nema brojeve za preusmeravanje poziva, pa izveštaj o pozivima iz oglasa ne radi kao u nekim drugim zemljama. Uzmite poseban broj telefona koji stoji samo u oglasima i na odredišnoj stranici. Za svaki poziv zapišite da li je zvalo fizičko lice ili firma, da li je tura zakazana i da li je naplaćena. Posle mesec dana vidite koja kampanja vozi ture, a koja samo zvoni. Isto rešenje opisali smo za [šlep službe](/blog/google-ads-za-slep-sluzbu-pomoc-na-putu-cena-poziva-srbija-2026).
+
+## Kada oglasi nemaju smisla
+
+- Kada nemate dozvolu za transport otpada. Oglas samo ubrzava dan kad će vas neko prijaviti.
+- Kada ne možete da dostavite kontejner za dan ili dva. Vlasnik koji renovira ne čeka.
+- Kada ne znate koliko vas košta kilometar. Onda ne znate ni koja tura donosi novac.
+- Kada se cena na stranici razlikuje od cene na telefonu.
+
+Firme koje rade i rušenje ili iskop mogu ovaj tekst da spoje sa vodičem za [iznajmljivanje građevinskih mašina](/blog/google-ads-za-iznajmljivanje-gradjevinskih-masina-cena-upita-srbija-2026). Majstori iz tekstova za [molere i gipsare](/blog/google-ads-za-molere-i-gipsare-cena-upita-srbija-2026) i [keramičare](/blog/google-ads-za-keramicare-cena-leada-srbija-2026) su vaši budući stalni klijenti.
+
+## Plan za ovu nedelju
+
+Izvucite izveštaj o terminima pretrage za poslednjih 30 dana i odvojite vlasnike od izvođača. Stambene kontejnere, traženje posla i gradske usluge prebacite u negativne. Izračunajte zaradu po turi na 5, 15 i 25 km od baze. Stavite broj dozvole na stranicu. Napravite posebnu kampanju i stranicu za firme pre 12. decembra.
+
+Ako želite da to postavimo zajedno, pogledajte kako radimo [Google Ads za lokalne firme](/google-ads-agencija), koliko košta [vođenje Google reklama](/google-reklame-cena) i kakve su [cene digitalnog marketinga](/cene-digitalnog-marketinga), ili nam pišite preko [kontakt stranice](/kontakt). Prvo pogledamo nalog, flotu i zone, pa tek onda budžet.
+`,
+  },
+  {
     slug: 'kraj-akcije-cyber-monday-cene-telegram-woocommerce-niwa-ai-manychat-2026',
     title: 'Kraj akcije posle Cyber Monday-a: cene iz Telegrama, Niwa AI vs ManyChat',
     excerpt: 'Akcija traje do ponedeljka, a u utorak DM i dalje nudi stari popust. Kako Niwa AI i ManyChat prate cene u WooCommerce-u i kako ih vratiti sa telefona.',

@@ -3,6 +3,15 @@
 
 export const blogIndexPosts = [
   {
+    "slug": "google-ads-za-odvoz-suta-kontejnere-gradjevinski-otpad-cena-upita-srbija-2026",
+    "title": "Google Ads za odvoz šuta i kontejnere 2026: cena upita i zakon o otpadu",
+    "excerpt": "Vlasnik koji renovira i izvođač sa pet gradilišta ne vrede isto. Koliko sme da košta upit za kontejner, šta isključiti i šta novi zakon o otpadu menja od 2027.",
+    "date": "2026-11-29",
+    "category": "Google Ads",
+    "readTime": "9 min read",
+    "isDraft": false
+  },
+  {
     "slug": "kraj-akcije-cyber-monday-cene-telegram-woocommerce-niwa-ai-manychat-2026",
     "title": "Kraj akcije posle Cyber Monday-a: cene iz Telegrama, Niwa AI vs ManyChat",
     "excerpt": "Akcija traje do ponedeljka, a u utorak DM i dalje nudi stari popust. Kako Niwa AI i ManyChat prate cene u WooCommerce-u i kako ih vratiti sa telefona.",
