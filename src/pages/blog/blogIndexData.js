@@ -3,6 +3,15 @@
 
 export const blogIndexPosts = [
   {
+    "slug": "jednokratno-podesavanje-google-ads-ili-mesecno-vodjenje-cena-isplativost-srbija-2026",
+    "title": "Jednokratno podešavanje Google Ads ili mesečno vođenje: šta se isplati 2026",
+    "excerpt": "Podešavanje Google Ads naloga za 600 € ili vođenje za 400 € mesečno? Računica po budžetu, šta se pokvari kad niko ne gleda nalog i opcija sa 90 dana vođenja.",
+    "date": "2026-11-30",
+    "category": "Google Ads",
+    "readTime": "9 min read",
+    "isDraft": false
+  },
+  {
     "slug": "kontakti-iz-dm-saglasnost-email-lista-woocommerce-niwa-ai-manychat-2026",
     "title": "Kontakti iz DM-a posle Black Friday-a: ko sme na listu, Niwa AI vs ManyChat",
     "excerpt": "Posle Black Friday-a imate stotine ljudi iz DM-a i nove kupce. Ko sme da dobije Cyber Monday ponudu i kako Niwa AI i ManyChat beleže saglasnost.",

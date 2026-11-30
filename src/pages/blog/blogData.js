@@ -1,5 +1,136 @@
 const rawBlogPosts = [
   {
+    slug: 'jednokratno-podesavanje-google-ads-ili-mesecno-vodjenje-cena-isplativost-srbija-2026',
+    title: 'Jednokratno podešavanje Google Ads ili mesečno vođenje: šta se isplati 2026',
+    excerpt: 'Podešavanje Google Ads naloga za 600 € ili vođenje za 400 € mesečno? Računica po budžetu, šta se pokvari kad niko ne gleda nalog i opcija sa 90 dana vođenja.',
+    date: '2026-11-30',
+    readTime: '9 min read',
+    category: 'Google Ads',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Google Ads', 'Vođenje kampanja', 'Cena', 'Marketing budžet', 'Agencija', 'ROI'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Vlasnik firme za ugradnju klima uređaja dobije dve ponude. Prva: podešavanje Google Ads naloga jednom, 600 €, i posle toga vodi sam. Druga: mesečno vođenje, 400 € svakog meseca. Budžet za oglase mu je 500 € mesečno. Na papiru je odluka laka, jer druga ponuda za godinu dana košta skoro koliko ceo budžet za oglase.
+
+Samo što cena ponude ne kaže šta će biti sa nalogom u trećem, šestom i devetom mesecu, kada ga onaj ko ga je podesio više ne otvara. Brojke u ovom tekstu su primer, ne cenovnik. Računica jeste stvarna i možete je ponoviti sa svojim brojkama.
+
+## Šta dobijete kada platite jednokratno podešavanje
+
+Dobro podešavanje je ozbiljan posao. Uključuje strukturu kampanja po uslugama, ključne reči i tipove podudaranja, prvu listu negativnih ključnih reči, oglase, ciljanje lokacija, merenje konverzija i proveru da forma i poziv sa sajta zaista stižu u nalog.
+
+Sve to je slika naloga na dan pokretanja. Kampanja posle toga radi u aukciji koja se menja svake nedelje. Ljudi kucaju nove pretrage, konkurenti menjaju ponude, sajt dobija novu formu, a Google dodaje i menja opcije u nalogu. Podešavanje kupuje dobar početak. Ne kupuje održavanje.
+
+## Šta se pokvari kada niko ne gleda nalog
+
+Četiri dela naloga traže redovan pregled, i to piše u Googleovoj sopstvenoj dokumentaciji.
+
+Prvi su pretrage koje pokreću oglase. [Izveštaj o terminima za pretragu](https://support.google.com/google-ads/answer/2472708?hl=en) pokazuje stvarne pretrage na kojima se oglas prikazao. Google u tom članku sam preporučuje da nebitne termine dodate kao negativne ključne reči. Lista negativnih reči sa dana pokretanja ne zna za pretrage koje će se pojaviti za tri meseca. Ako niko ne čita izveštaj, novac odlazi na "klima uređaj polovan", "servis klime posao" i slične upite. Više o tome u tekstu o [tipovima podudaranja ključnih reči](/blog/tipovi-podudaranja-kljucnih-reci-google-ads-lead-generation-srbija-2026).
+
+Drugi su automatske preporuke. Ako je u nalogu uključena automatska primena preporuka, Google može sam da doda ključne reči sa širokim podudaranjem, uključi partnere za pretragu ili proširenje na Display mrežu. Sve to je na [Googleovoj listi preporuka koje se mogu primeniti automatski](https://support.google.com/google-ads/answer/10279006?hl=en). Pažljivo podešen nalog posle par meseci nije isti nalog. Šta isključiti objašnjavamo u tekstu o [oceni optimizacije i automatskim preporukama](/blog/google-ads-ocena-optimizacije-automatske-preporuke-srbija-2026).
+
+Treće je merenje konverzija. Novi plugin za formu, promena teme ili novi broj telefona na sajtu mogu da prekinu merenje, a da oglasi rade dalje kao da je sve u redu. Strategija ponuda tada uči na pogrešnim podacima. Zato [praćenje konverzija](/blog/pracenje-konverzija-lead-generation-srbija-2026) mora neko da proverava, ne samo da ga jednom postavi.
+
+Četvrto su nove opcije u nalogu. U oktobru 2026. Google je promenio način na koji se kontrolišu [partneri za pretragu](/blog/google-ads-partneri-za-pretragu-iskljuciti-ograniciti-budzet-upiti-srbija-2026). Nalog podešen u martu nema ta podešavanja, pa radi po podrazumevanim. Slično je sa [AI Max za pretragu](/blog/ai-max-google-ads-pretraga-kada-ukljuciti-iskljuciti-upiti-srbija-2026), koji menja uparivanje pretraga i tekst oglasa i traži posebnu odluku za svaku kampanju.
+
+Nijedna od ovih stvari ne pravi problem prvog dana. Problem raste polako, a CPL u nalogu može i dalje da izgleda pristojno dok pravi upiti postaju sve skuplji.
+
+## Računica: kada se mesečno vođenje isplati
+
+Uzmimo primer sa početka i dodajmo jednu brojku: firma od jednog prosečnog posla zaradi 250 € bruto dobiti. To je zarada posle materijala i rada, pre marketinga. Kako se ta brojka računa piše u tekstu o [bruto marži i marketing budžetu](/blog/bruto-marza-marketing-budzet-roi-srbija-2026).
+
+Prva opcija je da vlasnik vodi nalog sam. To nije besplatno. Pola sata nedeljno za pretrage i negativne ključne reči i sat mesečno za pregled konverzija iznosi oko tri sata mesečno. Ako mu je sat vredan 20 €, to je 60 €. Dodajmo kvartalnu proveru od spoljnog stručnjaka za 150 €, odnosno 50 € mesečno. Samostalno vođenje tako realno košta oko 110 € mesečno.
+
+Za prvu godinu, sa podešavanjem od 600 €, opcije izgledaju ovako:
+
+- podešavanje, pa samostalno vođenje sa kvartalnom proverom: 1.920 €;
+- podešavanje, pa mesečno vođenje od 400 €: 5.400 €;
+- podešavanje, tri meseca vođenja, pa samostalno vođenje: 2.790 €.
+
+Razlika između prve dve opcije je 290 € mesečno. Pri bruto dobiti od 250 € po poslu, mesečno vođenje mora da donese oko 1,2 posla više mesečno nego što bi vlasnik postigao sam. Ako ne donosi, plaćate uslugu koja se ne vraća.
+
+## Prag koji odlučuje: koliki je fee u odnosu na budžet
+
+Drugi način da gledate istu stvar je odnos honorara i budžeta. Kada je budžet mali, vođenje mora da napravi ogromnu razliku da bi se isplatilo samo kroz uštedu.
+
+Uz isti fee od 400 €, ovoliko vođenje mora da "vrati" kroz manje rasipanja ili više poslova, u odnosu na samostalno vođenje:
+
+- uz budžet od 500 € mesečno, 58% budžeta;
+- uz 1.000 €, 29%;
+- uz 2.000 €, 14,5%;
+- uz 4.000 €, 7,2%.
+
+Na 500 € budžeta vođenje ne može da se isplati samo čišćenjem pogrešnih klikova, jer bi više od pola budžeta moralo da ide u prazno. Tu se isplati samo ako stvarno donosi nove poslove: bolji oglasi, bolja stranica, bolje kvalifikovani upiti. Na 2.000 € i više priča se okreće. Tada je dovoljno da redovan rad na pretragama, ponudama i stranici vrati oko 15% budžeta, a to se lako proveri u izveštaju o pretragama i istoriji promena.
+
+Opseg budžeta i honorara za tržište u Srbiji imate na stranici [Google reklame cena](/google-reklame-cena), a širu sliku na stranici [cene digitalnog marketinga](/cene-digitalnog-marketinga).
+
+## Kada je jednokratno podešavanje pravi izbor
+
+Podešavanje bez mesečnog vođenja ima smisla kada je ispunjeno sve ovo:
+
+- budžet je ispod 1.000 € mesečno i ne planirate da ga skoro povećate;
+- nudite jednu ili dve usluge u jednom gradu, sa stabilnom tražnjom tokom godine;
+- u firmi postoji osoba koja može pola sata nedeljno da pročita izveštaj o pretragama i doda negativne ključne reči;
+- nalog je vaš i imate administratorski pristup.
+
+Ako bilo šta od ovoga fali, posebno osoba koja će gledati nalog, jednokratno podešavanje je jeftin početak za nalog koji će za šest meseci trošiti novac na pogrešne pretrage.
+
+## Kada mesečno vođenje nije luksuz
+
+Mesečno vođenje se brže vraća kada:
+
+- budžet prelazi 1.500 do 2.000 € mesečno;
+- imate više usluga, gradova ili sezona, pa kampanje stalno traže prerasporedu novca;
+- prodajni ciklus je duži i treba povezati upite iz CRM-a sa nalogom, kroz [kvalifikovane konverzije](/blog/kvalifikovane-konverzije-google-ads-lead-generation-srbija-2026);
+- konkurenti u vašoj niši aktivno menjaju ponude i oglase;
+- nemate nikoga ko bi redovno radio na nalogu.
+
+Kako se fee obično obračunava i šta treba da uđe u uslugu, piše u tekstovima o [ceni vođenja Google Ads kampanja](/blog/vodjenje-google-ads-kampanja-cena-srbija-2026) i o [fiksnom fee-u, procentu budžeta i performance modelu](/blog/fiksni-fee-procenat-budzeta-performance-agencija-srbija-2026). Detaljno poređenje modela naplate imate i na stranici [fiksna naknada ili revenue share](/fiksna-naknada-vs-revenue-share).
+
+## Treća opcija: podešavanje plus 90 dana vođenja
+
+Najviše izmena u novom nalogu desi se u prvih nekoliko meseci. Tada se pojavljuje najviše novih pretraga, merenje se proverava na stvarnim upitima, a strategija ponuda tek uči. Posle toga nalog se smiri i nedeljni posao postaje kraći.
+
+Zato je za mnoge male firme najbolji dogovor ovakav: podešavanje, tri meseca vođenja, pa primopredaja. U našem primeru to je 2.790 € za prvu godinu, umesto 5.400 €. Posle 90 dana odluka se donosi na osnovu podataka: koliko je bilo pogrešnih pretraga, koliko je upita stvarno postalo posao i da li vlasnik ima vremena za nedeljni pregled.
+
+Da bi primopredaja imala smisla, tražite pisano:
+
+- spisak konverzija koje se mere i kako se testiraju;
+- listu negativnih ključnih reči i pravilo po kojem se dopunjuje;
+- šta proveravate svake nedelje, a šta jednom mesečno;
+- ko vas zove kada merenje prestane da radi.
+
+## Kako da proverite šta ste stvarno platili
+
+Bez obzira na to koju opciju izaberete, Google Ads ima alat koji pokazuje istinu. [Istorija promena](https://support.google.com/google-ads/answer/19888?hl=en) prikazuje sve izmene na nalogu, kampanjama i grupama oglasa za poslednje dve godine, sa imejlom osobe koja je izmenu napravila.
+
+Ako plaćate mesečno vođenje, otvorite istoriju promena za prošli mesec. Ako tu nema dodatih negativnih ključnih reči, izmena oglasa ni promena ponuda, mesečni izveštaj je samo izveštaj.
+
+Ako ste platili podešavanje, proverite da su promene napravljene u vašem nalogu, a ne u nalogu agencije koji ćete kasnije morati da napustite. O tome šta se dešava sa nalogom kada se saradnja prekine piše u tekstu o [ugovoru sa marketing agencijom](/blog/ugovor-sa-marketing-agencijom-minimalno-trajanje-otkazni-rok-cena-izlaska-srbija-2026).
+
+Ako vodite sami, istorija promena pokazuje i da li je neko drugi menjao nalog. To uključuje Googleov sistem kada je automatska primena preporuka uključena.
+
+## Nedeljni pregled od 30 minuta ako vodite sami
+
+Ako izaberete podešavanje i samostalno vođenje, ovo je minimum:
+
+- Ponedeljak, 15 minuta: izveštaj o terminima za pretragu za prošlu nedelju. Nebitne pretrage dodajte kao negativne ključne reči, kako Google opisuje u uputstvu za [negativne ključne reči iz izveštaja o pretragama](https://support.google.com/google-ads/answer/7102466?hl=en).
+- Ponedeljak, 5 minuta: uporedite broj konverzija u nalogu sa brojem upita koje ste stvarno dobili. Ako se razlikuju, merenje je pokvareno.
+- Ponedeljak, 10 minuta: stranica sa preporukama i istorija promena. Odbijte ono što ne želite i proverite da niste nešto propustili.
+- Jednom mesečno: cena jednog pravog upita i jednog dobijenog posla, ne samo CPL. Zašto to nije isto objašnjava tekst [CPL nije CAC](/blog/cpl-nije-cac-cena-akvizicije-kupca-srbija-2026).
+
+Ako tih 30 minuta nedeljno u praksi ne nađete tri nedelje zaredom, to je jasan znak da vam treba vođenje ili bar kvartalna provera.
+
+## Šta da uradite pre nego što potpišete bilo koju ponudu
+
+Uzmite svoj mesečni budžet, honorar za vođenje i bruto dobit po poslu. Podelite honorar sa bruto dobiti po poslu i dobićete koliko poslova mesečno vođenje mora da donese da bi pokrilo samo sebe. U našem primeru to je 400 / 250, odnosno 1,6 posla mesečno. Zatim pitajte agenciju kako planira da ih donese, konkretno, za vaš nalog.
+
+Ako želite da to izračunamo zajedno za vašu firmu, pošaljite budžet, usluge i gradove preko stranice [kontakt](/kontakt). Reći ćemo vam iskreno da li vam treba mesečno vođenje, podešavanje sa 90 dana ili samo podešavanje. Kako radimo na Google nalogu vidite na stranici [Google Ads agencija](/google-ads-agencija).
+`,
+  },
+  {
     slug: 'kontakti-iz-dm-saglasnost-email-lista-woocommerce-niwa-ai-manychat-2026',
     title: 'Kontakti iz DM-a posle Black Friday-a: ko sme na listu, Niwa AI vs ManyChat',
     excerpt: 'Posle Black Friday-a imate stotine ljudi iz DM-a i nove kupce. Ko sme da dobije Cyber Monday ponudu i kako Niwa AI i ManyChat beleže saglasnost.',
