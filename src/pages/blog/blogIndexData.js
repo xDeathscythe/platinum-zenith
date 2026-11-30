@@ -3,6 +3,15 @@
 
 export const blogIndexPosts = [
   {
+    "slug": "poklon-do-budzeta-instagram-dm-woocommerce-niwa-ai-manychat-2026",
+    "title": "Poklon do 5.000 dinara u DM-u: Niwa AI vs ManyChat za WooCommerce",
+    "excerpt": "Kupac u DM-u traži poklon do 5.000 dinara. ManyChat odgovara iz kucane liste, a Niwa AI proverava današnju WooCommerce cenu, varijantu i stanje.",
+    "date": "2026-11-30",
+    "category": "E-Commerce",
+    "readTime": "8 min read",
+    "isDraft": false
+  },
+  {
     "slug": "jednokratno-podesavanje-google-ads-ili-mesecno-vodjenje-cena-isplativost-srbija-2026",
     "title": "Jednokratno podešavanje Google Ads ili mesečno vođenje: šta se isplati 2026",
     "excerpt": "Podešavanje Google Ads naloga za 600 € ili vođenje za 400 € mesečno? Računica po budžetu, šta se pokvari kad niko ne gleda nalog i opcija sa 90 dana vođenja.",

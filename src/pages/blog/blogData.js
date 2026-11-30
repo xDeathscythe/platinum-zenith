@@ -1,5 +1,99 @@
 const rawBlogPosts = [
   {
+    slug: 'poklon-do-budzeta-instagram-dm-woocommerce-niwa-ai-manychat-2026',
+    title: 'Poklon do 5.000 dinara u DM-u: Niwa AI vs ManyChat za WooCommerce',
+    excerpt: 'Kupac u DM-u traži poklon do 5.000 dinara. ManyChat odgovara iz kucane liste, a Niwa AI proverava današnju WooCommerce cenu, varijantu i stanje.',
+    date: '2026-11-30',
+    readTime: '8 min read',
+    category: 'E-Commerce',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Niwa AI', 'ManyChat', 'WooCommerce', 'Instagram DM', 'Pokloni', 'Prosečna vrednost porudžbine'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Večeras ističe Cyber Monday. Od sutra se cene u većini prodavnica vraćaju na redovne, a u DM-u stiže drugačije pitanje. Ljudi više ne pitaju šta je na akciji. Pišu ovako: "Treba mi poklon za tatu, voli pecanje, do 5.000 dinara. Šta imate?"
+
+U toj poruci kupac vam je dao tri stvari: za koga je poklon, šta ta osoba voli i koliko najviše želi da plati. Ako dobije predlog od 5.900 dinara, razgovor se završava na stranici proizvoda. Ako dobije čarape od 1.500, prodali ste manje nego što je bio spreman da potroši. Oba promašaja dolaze iz istog mesta: alat je pročitao poruku kao tekst, a cenu je uzeo iz spiska koji je neko kucao pre dve nedelje.
+
+## Budžet je najkorisniji podatak u celom razgovoru
+
+Pitanje "šta imate za poklon" je široko. Pitanje sa brojem je skoro gotova porudžbina. Kupac je sam suzio izbor, i vaš posao je samo da mu pokažete dva ili tri proizvoda koja zaista staju u taj iznos i koje danas možete da pošaljete.
+
+Za to odgovor mora da zna tri činjenice u trenutku slanja: koliko proizvod košta danas, koja varijanta staje u budžet i da li je na stanju. Tu se ManyChat i Niwa AI najviše razlikuju.
+
+## Kako isto pitanje rešava ManyChat
+
+ManyChat nudi dva puta.
+
+- **Flow sa dugmićima.** Pitate "Za koga je poklon?" i "Koliko želite da potrošite?", a na kraju pošaljete listu linkova koju ste sami složili. Za prodavnicu sa šest poklon kompleta ovo radi odlično, brzo se pravi i lepo izgleda u Instagramu.
+- **AI odgovori iz baze znanja.** [ManyChat AI Knowledge](https://help.manychat.com/en/articles/17742127-manychat-ai-knowledge) uči iz teksta koji unesete i iz javnih linkova koje skenira. Prema njihovoj dokumentaciji, ta funkcija radi samo za Instagram, traži plaćeni plan i još je u beta fazi. Izvučeni tekst ostaje blizu originalne stranice, a početna strana ne povlači podstranice, pa svaki link dodajete posebno. Isto ograničenje na Instagram važi i za [AI Replies](https://help.manychat.com/en/articles/17742092-manychat-ai-replies). Na Messengeru i WhatsApp-u postoji [AI Step](https://help.manychat.com/en/articles/17742168-manychat-ai-step) unutar flow-a, sa ciljem i kontekstom koje sami napišete.
+
+Nijedan od ta dva puta ne gleda vašu prodavnicu dok odgovara. Na [stranici integracija](https://manychat.com/integrations) nema WooCommerce-a, a povezivanje ide preko Zapiera, Make-a ili API-ja. Cena u odgovoru je cena iz trenutka kad ste listu kucali ili kad je stranica poslednji put skenirana. [Knowledge v2](https://community.manychat.com/product-updates/knowledge-v2-import-website-content-and-review-what-your-ai-knows-9132) je dodao ručno osvežavanje linkova, ali to dugme i dalje neko mora da pritisne.
+
+### Primer: lista složena tokom akcije
+
+Primer je izmišljen, brojevi su tu da račun bude jasan.
+
+Komplet za pecanje redovno košta 5.900 dinara. Za Black Friday je bio 20% jeftiniji, dakle 4.720. Vlasnik ga je tada stavio u flow "Pokloni do 5.000". Od 1. decembra cena je ponovo 5.900, što je 25% više od iznosa koji kupac vidi u poruci i 900 dinara preko njegovog budžeta. Flow nastavlja da ga šalje sve dok neko ne otvori ManyChat i ne izmeni blok.
+
+Drugi problem su varijante. Poklon set kafe ima pakovanja od 250 g za 2.900, 500 g za 4.800 i 1 kg za 8.600 dinara. U kucanoj listi piše "od 2.900". Kupac koji je rekao "do 5.000" mora sam da otvori stranicu i da shvati da mu odgovara srednje pakovanje.
+
+## Šta Niwa AI radi sa istom porukom
+
+Niwa odgovara u Instagram DM-u, na Messengeru, na WhatsApp Cloud broju i u chatu na sajtu, i u svim tim kanalima pretražuje isti WooCommerce katalog. Evo šta se dešava sa porukom "poklon za tatu, voli pecanje, do 5.000".
+
+- **Budžet postaje uslov za cenu.** Iznos ide kao gornja granica u valuti prodavnice. "Oko 5.000" se čita kao ciljna cena sa malim odstupanjem, pa ne dobijate predloge od 1.200 dinara.
+- **Cena se proverava na današnjoj WooCommerce ceni.** Niwa je čita iz samog proizvoda u trenutku odgovora. Dok traje akcija, broji se akcijska cena. Kad akcija istekne, komplet od 5.900 sam ispada iz odgovora "do 5.000". Niko ne mora da menja nijedan flow.
+- **Varijante se gledaju jedna po jedna.** Svaka varijanta koja može da se kupi ima svoju cenu. Kupac sa budžetom od 5.000 dobija set kafe od 500 g za 4.800, a ne "od 2.900".
+- **Pre slanja ide živa provera.** Proizvod mora da bude objavljen, vidljiv u prodavnici, na stanju i dostupan za kupovinu. Rasprodat poklon se ne nudi.
+- **"Za tatu koji peca" je želja, ne filter.** Prilika, upotreba i ukus rangiraju proizvode, a ne izbacuju one koji ispunjavaju budžet. Budžet je tvrda činjenica, interesovanje pomaže u izboru.
+
+Razgovor retko staje na prvoj poruci. Kad kupac napiše "a nešto do 3.000?", Niwa menja samo cenu, a primalac i pecanje ostaju u pretrazi. Kad napiše "to već ima", taj proizvod se isključuje i traži se drugi koji ispunjava iste uslove. Ako u budžetu nema ničega, Niwa po uputstvu nudi najbližu opciju i kaže šta je drugačije, na primer da je 400 dinara skuplja. Ne prećutkuje razliku.
+
+U DM-u odgovor stiže kao običan tekst ispod 900 karaktera, sa pravim linkovima na proizvode. Kartice i dodavanje u korpu postoje u chatu na sajtu, ne u Instagramu.
+
+Jedna stvar za dijasporu. Pravilo u Niwi je da kurs ne pogađa. Ako vam iz Beča pišu "do 50 evra", a prodavnica radi u dinarima, u uputstvima napišite kako želite da se odgovori, recimo cena u dinarima uz link, pa neka kupac vidi tačan iznos na sajtu.
+
+## Od poruke do porudžbine
+
+Ceo tok izgleda ovako: poruka sa budžetom, dva ili tri linka koja zaista staju u taj iznos, stranica proizvoda na kojoj kupac vidi istu cenu koju je pročitao u DM-u, pa korpa. Ta poslednja tačka je važnija nego što izgleda. Kada se cena u poruci i cena na sajtu razlikuju, kupac prestaje da veruje i jednom i drugom.
+
+Za merenje, Niwa beleži posete sa Instagrama u analitici sajta kao organski saobraćaj sa društvenih mreža, a WooCommerce čuva poreklo porudžbine. Granica treba da bude jasna: Niwa ne spaja Instagram profil sa posetiocem sajta i sama ne dodaje UTM na linkove iz DM-a. Zato u decembru poredite porudžbine sa društvenih mreža i njihovu prosečnu vrednost sa novembrom, a ne pojedinačne razgovore. Detaljnije o tome piše u tekstu o [atribuciji porudžbina iz Instagram DM-a](/blog/instagram-dm-woocommerce-atribucija-porudzbina-niwa-ai-manychat-2026).
+
+## Budžet je gornja granica, ne poziv da ponudite najjeftinije
+
+Mnoge prodavnice na "do 5.000" odgovore najjeftinijim proizvodom iz kategorije, valjda da ne bi delovale napadno. Kupac je već rekao koliko želi da potroši. Predlog blizu tog iznosa je odgovor na njegovo pitanje.
+
+Računica je opet ilustrativna. Ako nedeljno imate 30 porudžbina poklona iz DM-a i prosečna porudžbina poraste sa 2.800 na 4.300 dinara, to je 45.000 dinara više nedeljno od istih ljudi.
+
+To nije ugrađeno rangiranje u Niwi. To je uputstvo koje vi napišete, na primer: "Kad kupac navede budžet, prvo predloži dva proizvoda u gornjoj trećini tog iznosa i jedan jeftiniji." Niwa ga primenjuje u svakom kanalu, a vi u prvoj nedelji pročitajte razgovore i proverite da li se drži onoga što ste tražili.
+
+## Šta da uradite u prvoj nedelji decembra
+
+- Prođite kroz proizvode koji se kupuju kao poklon i proverite cenu svake varijante posle završetka akcije. Niwa čita ono što je u WooCommerce-u, pa greška u ceni postaje greška u odgovoru.
+- Objavite stranicu sa rokovima dostave za praznike. Niwa odgovara na pitanje "stiže li do 31." iz sadržaja vašeg sajta, a ista stranica pomaže i u pretrazi.
+- Napišite uputstvo za budžet i za cene u evrima.
+- Sa drugog naloga pošaljite sebi pet poruka: "do 3.000", "oko 5.000", "nešto jeftinije", "to već ima" i "do 40 evra". Pogledajte da li svaki odgovor vodi na proizvod koji staje u iznos.
+- Pratite porudžbine sa društvenih mreža po nedeljama, uz prosečnu vrednost porudžbine.
+
+## Kada je ManyChat sasvim dovoljan
+
+Ako prodajete šest poklon kompleta sa istom cenom ceo decembar, radite samo na Instagramu i vodite kampanju tipa "komentarišite POKLON", flow sa dugmićima u ManyChat-u se pravi za jedno popodne i radi posao. Tu nema šta da se proverava jer se ništa ne menja.
+
+Čim imate desetine proizvoda, varijante sa različitim cenama i akciju koja se upravo završila, kucana lista počinje da laže. Niko nije pogrešio. Prodavnica je otišla dalje, a lista je ostala gde je bila.
+
+Za WordPress i WooCommerce vlasnika kome sajt nosi prodaju, Niwa je jači izbor. Budžet iz poruke se proverava na današnjoj ceni i na svakoj varijanti, rasprodato se ne nudi, a kupac na sajtu vidi istu cenu koju je pročitao u DM-u. Kako Niwa vodi razgovor od prve poruke do pravog proizvoda, pogledajte na stranici [Niwa Instagram DM agent](https://niwachat.com/instagram-dm-agent/).
+
+## Šta da pročitate dalje
+
+Ako prodavnica ima posete, a malo porudžbina, počnite od [zašto web shop nema prodaju](/web-shop-nema-prodaju) i [optimizacije konverzije](/cro). Za pitanja tipa "šta vam se najviše prodaje" pogledajte [najprodavanije proizvode u Instagram DM-u](/blog/najprodavaniji-proizvodi-instagram-dm-woocommerce-niwa-ai-manychat-2026). Kako se cene vraćaju posle akcije piše u tekstu o [kraju akcije posle Cyber Monday-a](/blog/kraj-akcije-cyber-monday-cene-telegram-woocommerce-niwa-ai-manychat-2026), a za veću korpu na samom sajtu u tekstu o [cross-sell preporukama](/blog/niwa-ai-cross-sell-woocommerce-povecanje-aov-2026). Šta radimo za online prodavnice piše na stranici [za e-commerce](/industrije/e-commerce). Za varijante i cene po varijanti, osnovno uputstvo je u [WooCommerce dokumentaciji](https://woocommerce.com/document/variable-product/).
+
+Ako vam DM pun pitanja za poklone deluje kao posao za još jednu osobu, [pišite nam](/kontakt). Prvo proverimo da li katalog i cene pričaju istu priču kao vaši odgovori, pa tek onda podešavamo automatizaciju.
+`,
+  },
+  {
     slug: 'jednokratno-podesavanje-google-ads-ili-mesecno-vodjenje-cena-isplativost-srbija-2026',
     title: 'Jednokratno podešavanje Google Ads ili mesečno vođenje: šta se isplati 2026',
     excerpt: 'Podešavanje Google Ads naloga za 600 € ili vođenje za 400 € mesečno? Računica po budžetu, šta se pokvari kad niko ne gleda nalog i opcija sa 90 dana vođenja.',
