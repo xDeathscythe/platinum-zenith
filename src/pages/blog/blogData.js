@@ -1,5 +1,121 @@
 const rawBlogPosts = [
   {
+    slug: 'rok-isporuke-praznici-instagram-dm-woocommerce-niwa-ai-manychat-2026',
+    title: 'Rok isporuke za praznike u DM-u: Niwa AI vs ManyChat za WooCommerce',
+    excerpt: 'Kupac u DM-u pita stiže li paket do Nove godine. ManyChat odgovara iz kopije, a Niwa AI čita današnju stranicu o isporuci.',
+    date: '2026-12-01',
+    readTime: '9 min read',
+    category: 'E-Commerce',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Niwa AI', 'ManyChat', 'WooCommerce', 'Rok isporuke'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Od danas se u DM-u menja pitanje. Kupac je izabrao poklon, cena mu odgovara, i sad piše samo jedno: "Ako poručim večeras, stiže li do 31. u Kragujevac?"
+
+To pitanje odlučuje o kupovini. Ako odgovor bude oprezno "zavisi od kurirske službe", kupac ode u prodavnicu koja je napisala datum. Ako odgovor obeća isporuku koju kurir ne može da ispuni, porudžbinu ste dobili, a 2. januara dobijate i poruku "poklon nije stigao". Oba ishoda dolaze iz istog izvora: odakle alat u DM-u uzima rok.
+
+## Zašto je rok isporuke prodajno pitanje
+
+U decembru rok često vredi više od popusta. Kupac koji pita "stiže li do Nove godine" već je odlučio šta želi. Proverava samo da li da kupi kod vas ili da ode u tržni centar. Odgovor mora da sadrži datum, mesto i uslov, na primer "porudžbine do utorka 22. decembra stižu pre 31. decembra na adrese u Srbiji".
+
+Taj rok se tokom meseca menja. Kurirska služba javi da je preopterećena, zaliha stigne kasnije, vi odlučite da subotom ne pakujete. Zato je važno gde rok stoji i ko ga čita u trenutku kad kupac pita.
+
+## Odakle ManyChat uzima odgovor o roku
+
+U ManyChat-u imate dva uobičajena puta.
+
+- Flow na ključnu reč. Kupac napiše "rok" ili "dostava", a ManyChat pošalje tekst koji ste sami ukucali. Brzo se pravi i radi dok se rok ne promeni.
+- AI odgovori iz baze znanja. [ManyChat AI Knowledge](https://help.manychat.com/en/articles/17742127-manychat-ai-knowledge) uči iz teksta koji unesete i iz javnih linkova koje skenira. Po njihovoj dokumentaciji ta funkcija radi samo za Instagram, traži plaćeni plan i još je u beta fazi. Svaki link dodajete posebno jer početna strana ne povlači podstranice, a tekst sa slika, PDF-ova i video zapisa se ne čita. Na Messengeru i WhatsApp-u postoji [AI Step](https://help.manychat.com/en/articles/17742168-manychat-ai-step) unutar flow-a, sa kontekstom koji sami napišete.
+
+Kod oba puta rok živi u ManyChat-u kao kopija. [Knowledge v2](https://community.manychat.com/product-updates/knowledge-v2-import-website-content-and-review-what-your-ai-knows-9132) je dodao dugme Refresh, kojim ponovo skenirate stranicu kad se sadržaj promeni. Objava ne opisuje automatsko osvežavanje, pa neko mora da se seti da ga pritisne. Kod flow-a na ključnu reč tekst menjate ručno u svakom bloku gde se rok pominje.
+
+### Primer: rok koji se pomerio
+
+Primer je izmišljen, a brojevi služe samo da račun bude jasan.
+
+Krajem novembra prodavnica na sajtu i u ManyChat-u napiše: "Porudžbine do četvrtka 24. decembra stižu pre Nove godine." U utorak 15. decembra kurir javi da više ne garantuje te rokove, pa vlasnik na sajtu promeni datum na utorak 22. decembra. U ManyChat-u niko ne pritisne Refresh.
+
+U sredu 23. i četvrtak 24. decembra stiže po 40 pitanja dnevno o roku. Ako svaki četvrti kupac poruči jer je dobio odgovor "stiže", to je 20 porudžbina sa obećanjem koje ne možete da ispunite. Uz prosečnu porudžbinu od 4.500 dinara to je 90.000 dinara prodaje koja 2. januara postaje reklamacija, povrat ili loša recenzija.
+
+Niko tu nije lagao. Sajt je rekao jedno, a kopija u drugom alatu nešto drugo.
+
+## Šta Niwa AI radi sa istim pitanjem
+
+Niwa odgovara u Instagram DM-u, na Messengeru, na WhatsApp Cloud broju i u chatu na sajtu, i u svim tim kanalima čita isti WordPress sajt. Za pitanja o isporuci, uslovima i kontaktu ne koristi kopiju koju ste joj dali pre dve nedelje.
+
+- Čita trenutni tekst stranice. Niwa pretražuje objavljene stranice sajta i čita njihov današnji sadržaj u trenutku odgovora, nezavisno od toga da li je njen indeks već osvežen. Stranice pod lozinkom i nacrti se ne čitaju.
+- Čuvanje stranice osvežava znanje. Kad sačuvate stranicu, post ili proizvod, Niwa obnavlja indeks za taj sadržaj. Izmena menija, widgeta, podešavanja teme ili Elementora pokreće osvežavanje celog znanja o sajtu.
+- Radni dani ostaju radni dani. Uputstvo u Niwi traži da se uslovi i radni dani iz stranice prenesu tačno. Ako dve stranice govore različito, novija i konkretnija ima prednost samo kad se izričito sukobljavaju. Stari datum ipak obrišite, ne oslanjajte se na to pravilo.
+- Proizvod se proverava uživo. Kad kupac pita "imate li ovo da stigne do Božića", pre odgovora se proverava da li je proizvod objavljen, vidljiv i na stanju. Rasprodat poklon ne dobija obećanje o roku.
+
+U DM-u odgovor stiže kao običan tekst ispod 900 karaktera, sa pravim linkovima. Kupac dobije datum i link na stranicu sa rokovima ili na proizvod, pa na sajtu vidi isti datum koji je pročitao u poruci.
+
+U primeru iznad, Niwa bi od 15. decembra pisala 22. decembar, jer je to datum na sajtu. Vlasnik nije menjao nijedan flow.
+
+Dve granice treba da znate unapred. Niwa sama ne računa rok od današnjeg dana i radnih dana kurira, nego prenosi ono što piše na stranici. Zato na stranici treba da stoji datum, a ne "3 do 5 radnih dana". Druga granica: Niwa nema alat kojim kupac proverava svoju porudžbinu. Pitanje "gde mi je paket" ide čoveku, i za to postoji prebacivanje razgovora koje je opisano u tekstu o tome kad [kupac u DM-u traži čoveka](/blog/kupac-trazi-coveka-instagram-dm-woocommerce-niwa-ai-manychat-2026).
+
+## Kako da napišete stranicu sa rokovima za praznike
+
+Ova stranica je izvor odgovora za Niwu, za kupca koji je otvori iz DM-a i za Google. Napišite je jednom kako treba.
+
+- Neka bude obična WordPress stranica, javna i bez lozinke, na primer "Rokovi isporuke za praznike 2026".
+- Rok pišite tekstom. Baner sa datumom na slici ne čita ni Niwa, ni ManyChat, ni većina kupaca na telefonu.
+- Za svaku zonu po jedan datum, sa danom u nedelji: "Srbija: porudžbine do utorka 22. decembra stižu pre 31. decembra. Bosna i Hercegovina i Crna Gora: do petka 18. decembra." Datumi u ovom primeru su izmišljeni, vaše određuju kurir i vaše pakovanje.
+- Napišite šta važi posle tog datuma. "Šaljemo i dalje, ali ne obećavamo isporuku pre praznika" je odgovor koji štiti i kupca i vas.
+- Dodajte lično preuzimanje ili poklon vaučer ako ih imate. To je prodaja koja ostaje i kad paket više ne može da stigne.
+- Kad se rok promeni, menjajte ga na toj stranici i obrišite stari datum iz FAQ-a, opisa proizvoda i obaveštenja na vrhu sajta.
+
+Stranicu linkujte iz podnožja i sa stranice uslova isporuke. Kupac sa telefona do nje stiže iz podnožja ili iz linka u poruci.
+
+## Ista stranica radi i u Google pretrazi
+
+Pitanje "do kada poručiti da stigne pre Nove godine" kupci kucaju i u Google. Google za pojavljivanje u AI pregledima ne postavlja posebne zahteve. Po [dokumentaciji o AI funkcijama](https://developers.google.com/search/docs/appearance/ai-features), stranica mora biti indeksirana i podobna za prikaz u rezultatima sa isečkom teksta. Garancije za citat nema, ali stranica sa jasnim datumom ima šta da ponudi.
+
+Ako želite da Google zna i vaše opšte uslove dostave, postoji [podatak o politici isporuke](https://developers.google.com/search/docs/appearance/structured-data/shipping-policy), koji se podešava kroz označavanje stranice ili kroz Search Console. Po Google-u, podešavanja u Search Console-u imaju prednost nad označavanjem na sajtu. Prazničnu stranicu to ne zamenjuje, ali uslovi tako ostaju isti na sajtu i u pretrazi.
+
+Privatni razgovori iz DM-a se ne indeksiraju i ne pomažu SEO-u sami po sebi. Pomaže stranica koju ste napisali jer kupci stalno pitaju isto.
+
+## Od poruke do porudžbine: šta da merite
+
+Tok koji želite izgleda ovako: pitanje o roku u DM-u, odgovor sa datumom i linkom, stranica proizvoda, porudžbina pre roka.
+
+- WooCommerce [praćenje porekla porudžbina](https://woocommerce.com/document/order-attribution-tracking/) daje zasluge poslednjem kliku pre dolaska na sajt i beleži izvor svake porudžbine.
+- Niwa posete sa Instagrama u analitici sajta vodi kao organski saobraćaj sa društvenih mreža. Sama ne dodaje UTM na linkove iz DM-a i ne spaja Instagram profil sa posetiocem sajta.
+- Zato pratite porudžbine sa društvenih mreža po danima, posebno u poslednjih pet dana pre roka, i broj poruka "nije stiglo" posle praznika. Drugi broj vam kaže da li su odgovori bili tačni.
+
+Više o merenju piše u tekstu o [atribuciji porudžbina iz Instagram DM-a](/blog/instagram-dm-woocommerce-atribucija-porudzbina-niwa-ai-manychat-2026).
+
+## Test pre 15. decembra
+
+Sa drugog naloga pošaljite sebi nekoliko poruka i pročitajte odgovore kao kupac:
+
+- "stize li do 31. u Nis ako porucim danas" (bez dijakritika)
+- "a u Banjaluku?"
+- "ako porucim 23. decembra, stigne li?"
+- "imate li ovaj set na stanju da stigne do Božića?"
+- "gde mi je porudžbina 1234?"
+
+Prva tri moraju da vrate datum sa vaše stranice. Četvrto mora da proveri stanje. Peto treba da završi kod čoveka, a ne sa izmišljenim statusom. Zatim promenite datum na stranici, sačuvajte je i pošaljite prvo pitanje ponovo.
+
+## Kada je ManyChat sasvim dovoljan
+
+Ako imate jedan rok za ceo decembar, prodajete samo na Instagramu i ne planirate da ga menjate, odgovor na ključnu reč "ROK" u ManyChat-u se pravi za deset minuta i radi.
+
+Problem nastaje kad se rok pomeri usred sezone, a u decembru se skoro uvek pomeri. Tada imate dva mesta za istinu, sajt i kopiju u ManyChat-u, i druga zaostaje onoliko koliko vam treba da se setite Refresh dugmeta.
+
+Za WordPress i WooCommerce vlasnika to je jasan izbor u korist Niwe. Rok promenite na jednoj stranici, i od tog trenutka ga isto čitaju Instagram, Messenger, WhatsApp i chat na sajtu, a kupac na sajtu vidi isti datum koji je dobio u poruci. Kako Niwa vodi razgovor od pitanja do pravog proizvoda pogledajte na stranici [Niwa Instagram DM agent](https://niwachat.com/instagram-dm-agent/).
+
+## Šta da pročitate dalje
+
+Ako prodavnica ima posete, a malo porudžbina, počnite od [zašto web shop nema prodaju](/web-shop-nema-prodaju) i [optimizacije konverzije](/cro). Kako pitanja iz chata postaju stranice koje rade u pretrazi piše u tekstu o [pitanjima kupaca za SEO i AEO](/blog/pitanja-kupaca-iz-chata-seo-aeo-woocommerce-niwa-ai-2026). Za poklone sa budžetom pogledajte [poklon do 5.000 dinara u DM-u](/blog/poklon-do-budzeta-instagram-dm-woocommerce-niwa-ai-manychat-2026), a za proizvode koji se rasprodaju pred praznike [listu čekanja](/blog/lista-cekanja-rasprodat-proizvod-woocommerce-niwa-ai-manychat-2026). Šta radimo za online prodavnice piše na stranici [za e-commerce](/industrije/e-commerce).
+
+Ako želite da decembar prođe bez reklamacija zbog roka, [pišite nam](/kontakt). Prvo proverimo da li sajt, DM i kurir govore isti datum, pa tek onda podešavamo automatizaciju.
+`,
+  },
+  {
     slug: 'poboljsane-konverzije-za-potencijalne-klijente-google-ads-podesavanje-crm-srbija-2026',
     title: 'Poboljšane konverzije za potencijalne klijente: Google Ads podešavanje 2026',
     excerpt: 'Kako da Google Ads uči iz potpisanih poslova umesto iz formi: poboljšane konverzije za leadove, telefon u +381 formatu, uvoz iz tabele i promene iz 2026.',
