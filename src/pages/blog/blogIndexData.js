@@ -3,6 +3,15 @@
 
 export const blogIndexPosts = [
   {
+    "slug": "poboljsane-konverzije-za-potencijalne-klijente-google-ads-podesavanje-crm-srbija-2026",
+    "title": "Poboljšane konverzije za potencijalne klijente: Google Ads podešavanje 2026",
+    "excerpt": "Kako da Google Ads uči iz potpisanih poslova umesto iz formi: poboljšane konverzije za leadove, telefon u +381 formatu, uvoz iz tabele i promene iz 2026.",
+    "date": "2026-12-01",
+    "category": "Google Ads",
+    "readTime": "10 min read",
+    "isDraft": false
+  },
+  {
     "slug": "poklon-do-budzeta-instagram-dm-woocommerce-niwa-ai-manychat-2026",
     "title": "Poklon do 5.000 dinara u DM-u: Niwa AI vs ManyChat za WooCommerce",
     "excerpt": "Kupac u DM-u traži poklon do 5.000 dinara. ManyChat odgovara iz kucane liste, a Niwa AI proverava današnju WooCommerce cenu, varijantu i stanje.",

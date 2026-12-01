@@ -1,5 +1,141 @@
 const rawBlogPosts = [
   {
+    slug: 'poboljsane-konverzije-za-potencijalne-klijente-google-ads-podesavanje-crm-srbija-2026',
+    title: 'Poboljšane konverzije za potencijalne klijente: Google Ads podešavanje 2026',
+    excerpt: 'Kako da Google Ads uči iz potpisanih poslova umesto iz formi: poboljšane konverzije za leadove, telefon u +381 formatu, uvoz iz tabele i promene iz 2026.',
+    date: '2026-12-01',
+    readTime: '10 min read',
+    category: 'Google Ads',
+    author: 'Aleksandar Nenadović',
+    role: 'Founder',
+    authorImage: 'aleksandar-nenadovic.jpg',
+    tags: ['Google Ads', 'Merenje konverzija', 'Poboljšane konverzije', 'CRM', 'Lead generation', 'Data Manager'],
+    image: '/hero-mktg-dark.jpg',
+    ogImage: 'https://platinumzenith.com/og-image.png',
+    content: `
+Firma koja radi kupatila po ključu dobija 120 upita mesečno iz Google Ads-a. Google Ads svaku poslatu formu broji kao konverziju i zadovoljno javlja da je cena konverzije pala. Prodaja vidi drugu sliku: više od polovine upita su ljudi koji traže cenu pločica po kvadratu, a ugovor se potpiše sa svakim šestim ozbiljnim kupcem. Kampanja uči iz forme, a novac se zarađuje na potpisanom poslu nedeljama kasnije, u stanu kupca ili na sastanku.
+
+Taj jaz zatvaraju **poboljšane konverzije za potencijalne klijente** (u Google dokumentaciji na engleskom: enhanced conversions for leads). Ovaj tekst je praktično uputstvo: šta se uključuje, šta mora da postoji na sajtu i u evidenciji upita, koje kolone idu u tabelu i kako da proverite da sve radi. Zašto se uopšte šalju kvalifikovani signali objasnili smo u tekstu o [kvalifikovanim konverzijama](/blog/kvalifikovane-konverzije-google-ads-lead-generation-srbija-2026). Ovde je reč o tome kako se to tehnički uradi u 2026.
+
+## Šta su poboljšane konverzije za leadove i po čemu se razlikuju od GCLID uvoza
+
+Klasičan uvoz oflajn konverzija radi preko GCLID-a, identifikatora klika koji Google dodaje u adresu stranice. Forma ga sačuva u skrivenom polju, vi ga čuvate uz upit, a kada upit postane posao, vratite GCLID u Google Ads. Problem je što taj lanac lako pukne. Kupac klikne oglas na telefonu, a formu pošalje sa laptopa tri dana kasnije. Ili prvo pozove, pa tek posle pošalje mejl. Ili dodatak za formu na WordPress-u nikada nije ni čuvao GCLID. U evidenciji ostane upit bez identifikatora, i Google nikada ne sazna da je taj klik doneo posao.
+
+Poboljšane konverzije za leadove dodaju drugi ključ za spajanje: mejl ili telefon iz forme. Google tag na sajtu u trenutku slanja forme pošalje heširanu verziju mejla ili telefona. Kada kasnije uvezete potpisan posao sa istim mejlom, Google spaja ta dva zapisa, a po [Googleovom opisu](https://support.google.com/google-ads/answer/15713840?hl=en) poredi ih i sa prijavljenim Google nalozima koji su videli oglas. Google navodi da ovo omogućava i merenje konverzija sa više uređaja. Na stranici o [Data Manageru](https://support.google.com/google-ads/answer/15707550?hl=en) klasičan uvoz preko GCLID-a naziva zastarelom funkcijom.
+
+GCLID se ne baca. Google izričito traži da ga šaljete uvek kada ga imate, a obavezan je ako na sajtu nemate tag koji prikuplja podatke iz forme.
+
+## Šta se promenilo u 2026
+
+Dve promene su bitne za svakoga ko već ima neko merenje.
+
+Od aprila 2026. poboljšane konverzije za veb i za leadove su jedno podešavanje. Google Ads istovremeno prima podatke iz taga na sajtu, iz Data Managera i preko API-ja, pa više ne birate jedan način. Postojeći korisnici koji su ranije prihvatili uslove za podatke kupaca prebačeni su automatski. Detalji su na stranici [o izmenama podešavanja](https://support.google.com/google-ads/answer/16884284?hl=en).
+
+Od 15. juna 2026. uvoz oflajn konverzija i poboljšanih konverzija za leadove prebačen je na Data Manager API i blokiran u Google Ads API-ju. Developer tokeni koji nisu poslali zahtev između januara i juna 2026. ne dobijaju nasleđeni pristup. Ako vam je programer ili agencija nekada napravila sopstvenu skriptu koja šalje konverzije iz CRM-a, proverite da li ona danas uopšte radi. Pitanje je jednostavno: da li skripta šalje na Data Manager API ili na stari Google Ads API? Ako niko ne zna odgovor, pogledajte kada je poslednja uvezena konverzija stigla u nalog.
+
+## Pre podešavanja: tri provere na sajtu
+
+Prvo, automatsko označavanje (auto-tagging) mora biti uključeno u nalogu. Bez njega nema GCLID-a ni za tag.
+
+Drugo, forma mora tražiti mejl ili telefon. Google preporučuje mejl jer je jedinstven i CRM ga retko prepravlja, a najbolje je tražiti oba.
+
+Treće, i ovo je mesto gde srpski sajtovi najčešće gube spajanje: telefon mora imati pozivni broj zemlje. Google u [uputstvu za Google tag](https://support.google.com/google-ads/answer/11021502?hl=en) piše da tag sam uklanja razmake i crtice, ali da broj mora sadržati pozivni broj. Kod nas ljudi u formu kucaju "064 123 4567". U formatu koji Google traži (E.164) to je +381641234567, bez nule ispred 64. Ako forma prima samo lokalni zapis, telefon kao ključ za spajanje ne radi. Rešenje je polje sa unapred upisanim +381 ili mali skript koji broj prevede u pun format pre slanja Googleu.
+
+Ako je forma u iframe-u, na primer ugrađena forma spoljnog servisa za zakazivanje, tag na vašoj stranici ne može da pročita polja. Googleova [kontrolna lista](https://support.google.com/google-ads/answer/16782203?hl=en) za taj slučaj predlaže da se podaci iz iframe-a proslede roditeljskoj stranici, na primer preko postMessage(). To je posao za programera, ne za podešavanje u nalogu.
+
+## Podešavanje korak po korak
+
+### Korak 1: uključite poboljšane konverzije i prihvatite uslove
+
+U Google Ads-u idite na Goals, pa Settings, otvorite panel Customer data use i označite Turn on enhanced conversions. Google pri tome traži da potvrdite da se na vaše korišćenje primenjuju Googleovi uslovi obrade podataka (Google Ads Data Processing Terms). Uslovi za podatke kupaca važe za ceo nalog. Ako konverzije prati menadžer nalog (MCC), uslove prihvata menadžer nalog. Nazivi menija ovde su na engleskom, jer srpski prevod interfejsa nismo proveravali.
+
+### Korak 2: neka tag čita formu
+
+Ako je Google tag direktno na sajtu, u podešavanjima taga otvorite Manage automatic event detection i uključite automatsko prikupljanje za Form interactions. Ako koristite Google Tag Manager, Google traži tip taga Google Ads User-Provided Data Event sa promenljivama koje čitaju mejl i telefon. Pošaljite probnu formu i u Tag Assistant-u proverite da li tag vidi mejl. Ako ne vidi, prelazi se na ručno podešavanje preko JavaScript-a, gde tagu tačno kažete koja vrednost je mejl, a koja telefon. Tu se rešava i +381.
+
+### Korak 3: napravite konverzije za ono što se dešava posle forme
+
+Za svaki korak u prodaji koji želite da merite pravite posebnu konverziju sa izvorom uvoz iz klikova. Google preporučuje kategorije Qualified lead i Converted lead. Za firmu sa izlaskom na teren to može biti:
+
+- Kvalifikovan upit, kada prodaja potvrdi da su lokacija, vrsta posla i budžet u vašem okviru.
+- Prihvaćena ponuda, kada kupac uplati avans ili potpiše ugovor.
+
+Više od tri koraka retko ima smisla. Svaki dodatni korak traži da neko u prodaji uredno menja status.
+
+### Korak 4: tabela iz evidencije upita
+
+Uvoz traži sledeće podatke za svaki red:
+
+- mejl, telefon ili oba, u istom obliku u kom su stigli iz forme;
+- GCLID, kad postoji;
+- naziv konverzije, tačno kao u nalogu;
+- vreme konverzije, kada se posao zaista desio, sa vremenskom zonom;
+- vrednost i valutu;
+- ID upita, da isti posao ne bude uvezen dvaput;
+- polje za saglasnost, koje Google snažno preporučuje jer bez njega konverzija može ostati nepripisana.
+
+Ako sami šaljete podatke preko API-ja ili ručnog fajla, mejl i telefon morate pre slanja normalizovati i heširati algoritmom SHA-256. Normalizacija znači: bez razmaka na početku i kraju, mala slova, telefon u formatu +381..., a kod gmail.com adresa bez tačaka pre znaka @. Grad i poštanski broj se ne heširaju.
+
+Ovde je i jedna stvar koja zvuči čudno, a Google je navodi kao obaveznu: uvozite sve konverzije tog tipa, i one koje nisu došle iz Google Ads-a. Ako prodaja u tabelu upisuje samo poslove "sa Google-a", spajanje radi lošije. Spajanje sa klikovima radi Google, ne vi.
+
+### Korak 5: Data Manager i dnevni uvoz
+
+Za malu firmu najkraći put je Google Ads Data Manager sa Google Sheets tabelom kao izvorom. Google piše da Data Manager kod Sheets, SFTP i sličnih izvora pri svakom pokretanju uvozi konverzije iz poslednjih 90 dana, pa tabela može da drži taj period, a ID upita sprečava dupliranje. Kontrolna lista snažno preporučuje dnevni uvoz i upozorava da ne šaljete konverzije sa vrednošću nula osim kod ispravki konverzija. Ako koristite HubSpot ili Salesforce, Data Manager ima direktne konektore.
+
+### Korak 6: prve dve do tri nedelje kao sekundarna konverzija
+
+Nova uvezena konverzija treba da bude sekundarna prve dve do tri nedelje. Tako je Google preporučuje u kontrolnoj listi. U tom periodu proveravate da li brojke odgovaraju vašoj evidenciji, a licitiranje i dalje radi na starom cilju. Tek kada se uvezeni kvalifikovani upiti u kampanjama poklapaju sa onim što prodaja vidi, prebacujete ih u primarne i menjate cilj licitiranja.
+
+## Koliko vredi kvalifikovan upit
+
+Kada konverzija ima vrednost, Google može da licitira za upite koji vrede više. Vrednost ne treba izmišljati. Računa se iz bruto dobiti po poslu i stope zatvaranja.
+
+Primer, brojke su ilustracija: bruto dobit po kupatilu je 360 €, a posao se potpiše sa jednim od šest kvalifikovanih upita. Jedan kvalifikovan upit tada vredi 360 / 6 = 60 €. Prihvaćena ponuda vredi punih 360 €. Ako se ponuda prihvati u jednom od dva slučaja, poslata ponuda vredi 180 €.
+
+Ključna reč je bruto dobit, ne prihod. Posao od 4.000 € sa 360 € zarade nije vredniji od posla od 1.500 € sa 400 € zarade. Kako se dolazi do dozvoljene cene kupca imate u tekstu [CPL nije CAC](/blog/cpl-nije-cac-cena-akvizicije-kupca-srbija-2026), a brz proračun u našem [ROI kalkulatoru](/alati/roi-kalkulator).
+
+## Na šta da optimizujete kada imate malo poslova
+
+Google u [izveštaju o dijagnostici](https://support.google.com/google-ads/answer/15249267?hl=en) navodi da su poboljšane konverzije najkorisnije oglašivačima koji imaju bar 20 konverzija nedeljno, računajući i one koje nisu iz oglasa.
+
+U primeru firme za kupatila: 120 upita mesečno je oko 27,7 nedeljno. Sa 45% kvalifikovanih to je 54 mesečno, oko 12,5 nedeljno. Sa jednim potpisanim poslom na šest kvalifikovanih ostaje 9 poslova mesečno, oko 2,1 nedeljno.
+
+Dva posla nedeljno je premalo da bi licitiranje učilo samo iz potpisanih ugovora. Razumniji raspored za ovakvu firmu je: kvalifikovan upit sa vrednošću kao primarna konverzija, prihvaćena ponuda kao sekundarna za izveštaje i proveru. Kada broj poslova poraste, cilj se pomera bliže novcu. Kad brojite i kvalifikovane upite iz preporuka i organske pretrage, kako Google ionako traži, brojka raste brže nego što izgleda iz samog naloga.
+
+## Najčešće greške
+
+- Telefon bez +381, pa spajanje radi samo preko mejla.
+- Prodaja upisuje samo poslove za koje misli da su došli sa Google-a.
+- Tabela se ažurira jednom mesečno, a ne svakog dana.
+- Nova konverzija odmah postaje primarna, pa se licitiranje menja pre nego što iko proveri brojke.
+- Stara skripta za API je prestala da radi 15. juna i niko nije primetio.
+- Forma u iframe-u, pa tag nikada ne vidi mejl.
+- CRM prepravlja mejl ili telefon pre uvoza, na primer spoji ime i mejl u jedno polje.
+
+Za evidenciju upita koja ovo podržava pogledajte tekst o [CRM-u za leadove](/blog/crm-za-leadove-evidencija-prodaja-srbija-2026), a za polja u formi tekst o [kvalifikaciji kroz kontakt formu](/blog/kontakt-forma-kvalifikacija-leadova-konverzija-srbija-2026).
+
+## Privatnost: šta mora da piše pored forme
+
+Mejl i telefon iz forme su podaci o ličnosti. Ako ih šaljete Googleu, makar i heširane, to mora da stoji u obaveštenju koje kupac vidi pri slanju forme. [Zakon o zaštiti podataka o ličnosti](https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html) u članu 23 traži da se u trenutku prikupljanja kaže svrha obrade i pravni osnov, ko su primaoci podataka i da li se podaci iznose u drugu državu. Politika privatnosti koja ne pominje Google Ads i merenje konverzija ovde nije dovoljna.
+
+Ako vam dolazi i publika iz EU, na primer dijaspora, pri povezivanju izvora podataka Google traži potvrdu da poštujete njegovu politiku saglasnosti korisnika iz EU. Za konkretan tekst obaveštenja posavetujte se sa pravnikom. Tehnički deo je kod nas, pravni tekst nije.
+
+## Kako da proverite da sve radi
+
+U Google Ads-u idite na Goals, pa Summary, pa karticu Diagnostics. Izveštaj ima četiri statusa kvaliteta podataka: Excellent, Good, Needs attention i Urgent. Među upozorenjima su da tag ne radi na formi, da mu nedostaju podaci iz forme, da uvoz nije ni pokušan i da nema poklapanja između uvezenih i prikupljenih podataka. Za poslednje Google upućuje na proveru normalizacije i heširanja. Kod srpskih formi prvo proverite telefon bez +381.
+
+Pre izveštaja pošaljite probnu formu i proverite tag kroz Tag Assistant, ili kroz Preview režim u Tag Manageru. Posle prvog uvoza, u kampanjama segmentirajte po novoj konverziji i gledajte kolonu All conv. (by conv. time). Ta brojka treba da liči na ono što prodaja ima u tabeli za isti period.
+
+Brz test za vaš nalog: uzmite poslednjih 50 kvalifikovanih upita i prebrojte koliko njih ima sačuvan GCLID. Koliko god da ih nema, toliko poslova Google danas ne vidi kao rezultat oglasa.
+
+## Ako ne želite sami da prolazite kroz ovo
+
+Ovo podešavanje može da se pokvari bez ijedne greške u interfejsu. Brojke stižu, samo su pogrešne. Mi ga radimo kao deo [vođenja Google Ads kampanja](/google-ads-agencija): forma, tag, +381, tabela iz evidencije, Data Manager i prelazak licitiranja na kvalifikovane upite. Okvirne cene vođenja su na stranici [cena Google reklama](/google-reklame-cena), a širi pregled na [cenama digitalnog marketinga](/cene-digitalnog-marketinga).
+
+Pošaljite nam preko stranice [kontakt](/kontakt) koju formu koristite i gde vodite upite. Reći ćemo vam šta od ovoga već imate i šta nedostaje da bi Google učio iz potpisanih poslova umesto iz poslatih formi.
+`,
+  },
+  {
     slug: 'poklon-do-budzeta-instagram-dm-woocommerce-niwa-ai-manychat-2026',
     title: 'Poklon do 5.000 dinara u DM-u: Niwa AI vs ManyChat za WooCommerce',
     excerpt: 'Kupac u DM-u traži poklon do 5.000 dinara. ManyChat odgovara iz kucane liste, a Niwa AI proverava današnju WooCommerce cenu, varijantu i stanje.',
